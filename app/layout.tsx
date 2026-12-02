@@ -32,6 +32,12 @@ export const metadata: Metadata = {
     images: ['/hero-trends-tv.jpg'],
   },
   icons: { icon: [{ url: '/favicon.ico' }, { url: '/logo-trends-tv.svg', type: 'image/svg+xml' }], apple: '/logo-trends-tv.svg' },
+  verification: {
+    other: {
+      'msvalidate.01': 'E37583D7AAC066138F23618DBD2D9E87',
+      'google-site-verification': 'ErArwPtN9avoDA3S5sh-9eIfuIDQtD6C-B-YdbV4EEk',
+    },
+  },
   robots: { index: true, follow: true },
 };
 
