@@ -1737,7 +1737,7 @@
      [
       "Activation",
       "Login details on WhatsApp",
-      "Usually within minutes"
+      "Once payment clears"
      ]
     ]
    },
@@ -1801,7 +1801,7 @@
    },
    {
     "type": "p",
-    "text": "Paying for IPTV Trends is simple once you know the process: pick a plan, message us on WhatsApp, confirm the payment options and the final total, pay, and get activated within minutes. There is no card stored, no automatic renewal, and no charge that can surprise you — and the free trial means you pay only after you have seen the service work. The risks are not in the payment itself but in paying the wrong person, paying before testing, or paying for a year under pressure, and all three are avoidable if you follow the order in this guide: trial, month, year, slowly."
+    "text": "Paying for IPTV Trends is simple once you know the process: pick a plan, message us on WhatsApp, confirm the payment options and the final total, pay, and your login details follow on WhatsApp once payment clears. There is no card stored, no automatic renewal, and no charge that can surprise you — and the free trial means you pay only after you have seen the service work. The risks are not in the payment itself but in paying the wrong person, paying before testing, or paying for a year under pressure, and all three are avoidable if you follow the order in this guide: trial, month, year, slowly."
    },
    {
     "type": "p",
@@ -3662,5 +3662,659 @@
     "a": "Test first, then buy. Start the free 24-hour trial on a game night, confirm the sports feed holds up at peak time, then buy one month, and only commit to the year after it has passed. Sort the sports lineup early, but do not pay for a year untested."
    }
   ]
+ },
+ {
+  "blocks": [
+   {
+    "level": 2,
+    "text": "iptv trends login guide: the three fields that get you in",
+    "type": "h"
+   },
+   {
+    "text": "IPTV Trends runs on Xtream Codes, a login format most IPTV players already know. Instead of a single password, you get three details that work together: a server address, a username, and a password. Type all three into a player such as TiviMate or IPTV Smarters Pro and the app pulls your channel list, films, and series straight from the server. Nothing else is needed to get started - no extra app from IPTV Trends, no separate account page, and no code to type on a website. The three fields are the whole login, and once they are saved in the player they stay there until the plan ends or you delete the playlist.",
+    "type": "p"
+   },
+   {
+    "text": "Each field has a job. The server address tells the player where to connect - it starts with http:// or https:// and usually ends with a port number, a colon followed by four or five digits, such as :8080. The username is a short string of letters and numbers that names your line on the server. The password is a second string that proves the line is yours. All three arrive together in one WhatsApp message after signup, and they must be entered exactly as sent. A single wrong character breaks the login, which is why copying and pasting beats typing by hand every time.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Field",
+      "What it does",
+      "What it looks like"
+     ],
+     [
+      "Server URL",
+      "Tells the player where to connect",
+      "Starts with http:// or https:// and ends with a port, such as :8080"
+     ],
+     [
+      "Username",
+      "Names your line on the server",
+      "A short mix of letters and numbers"
+     ],
+     [
+      "Password",
+      "Proves the line is yours",
+      "A second mix of letters and numbers, case sensitive"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "level": 2,
+    "text": "Where your IPTV Trends login details come from",
+    "type": "h"
+   },
+   {
+    "text": "Your login details arrive on WhatsApp after you sign up. The message comes from +212 604 034 330 and lists the server address, the username, the password, and the plan you bought. Save that message. It is the only copy of your details, and you will need it again if you change phones, reinstall a player, or set up a second screen. If the message has not arrived a short while after payment, check the chat again and reply to it rather than starting a new conversation - the thread already holds your order.",
+    "type": "p"
+   },
+   {
+    "text": "Keep the details private. Anyone with the three fields can watch on your line, and a shared login is the fastest way to get locked out when two streams fight over one slot. Do not post screenshots of the message in groups or forums, and do not send the details to anyone who claims to be support in a different chat. Real help comes through the same WhatsApp number that sent your login.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "The server URL, copied in full with http:// or https:// and the port number",
+     "The username, exactly as sent, with capitals kept as capitals",
+     "The password, exactly as sent - it is case sensitive",
+     "The plan length and the date it runs out",
+     "The WhatsApp number +212 604 034 330 saved in your contacts"
+    ],
+    "type": "list"
+   },
+   {
+    "level": 2,
+    "text": "How to log in with TiviMate",
+    "type": "h"
+   },
+   {
+    "level": 3,
+    "text": "Adding the playlist in TiviMate",
+    "type": "h"
+   },
+   {
+    "text": "TiviMate is the player most IPTV Trends viewers pick on a Firestick or Android TV, and its Xtream Codes setup takes about two minutes of tapping. Open TiviMate, go to Settings, then Playlists, and choose Add playlist. Pick Xtream Codes as the login type. Three boxes appear: server address, username, and password. Paste each value from your WhatsApp message, give the playlist a name you will recognise - IPTV Trends works - and press Next. TiviMate connects, reads the channel groups, and pulls the TV guide in the background.",
+    "type": "p"
+   },
+   {
+    "text": "Give the guide a few minutes to fill in before you judge the picture. Channel names and logos appear first; programme data follows group by group. If a group shows no guide data after a while, open Settings, then Playlists, pick the playlist, and run Update playlist - that forces a fresh pull from the server. Readers setting up a Firestick from scratch can follow the full walkthrough in our [IPTV Trends Firestick setup guide](/blog/iptv-trends-firestick-setup), which covers the install before this login step.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How to log in with IPTV Smarters Pro",
+    "type": "h"
+   },
+   {
+    "text": "IPTV Smarters Pro suits phones, tablets, and Android TV boxes, and its login screen is built around the same three fields. Open the app and tap Add User, then choose Login with Xtream Codes API. The form asks for any name - IPTV Trends is fine - plus the server address, username, and password from your WhatsApp message. Tap Add User and the app signs in, loads the live channels, the films, and the series, and drops you on the home screen. The multi-screen view, the catch-up rows, and the search bar all sit on that same login, so one correct entry sets up the whole app.",
+    "type": "p"
+   },
+   {
+    "text": "If the app spins on the loading screen for a long time, the server address is the first thing to re-check - a missing port or a mistyped letter stops the handshake before the channels can load. A login that works here but stutters on playback is a different problem, and our [IPTV Trends buffering fix](/blog/iptv-trends-buffering-fix) walks through the settings that steady the stream. Smarters also lets you add the same login twice under two names, but that still counts as one line, so it will not give you a second stream.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "The M3U playlist route",
+    "type": "h"
+   },
+   {
+    "text": "Some players have no Xtream Codes option, and for those the M3U playlist link is the fallback. It is a single web address that points at your channel list, and it usually arrives in the same WhatsApp message as the Xtream details. Paste the link into the player's playlist field, add the separate EPG link if one was sent, and the channels load the same way. M3U works in VLC, in Kodi, and in a long list of smaller players that never added Xtream support.",
+    "type": "p"
+   },
+   {
+    "text": "Xtream is the better pick when the player offers it. The login carries the channel groups, the logos, and the programme guide in one step, while M3U often needs the EPG link added by hand and can lose the group order on a refresh. M3U has one edge: it is a plain link, so it pastes into tools and scripts that take a URL and nothing else. Pick Xtream in TiviMate and Smarters, and keep M3U for the players that give you no other choice.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Logging in on a Smart TV with a MAC address and portal",
+    "type": "h"
+   },
+   {
+    "text": "A few Smart TV apps - the kind found on Samsung and LG sets - do not take a username and password at all. They ask for a portal URL and tie the line to the TV's MAC address, a code the app shows on its own settings screen. The fix is simple: open the app, write down the MAC address it shows, and send it on WhatsApp to +212 604 034 330 with the portal address from your message. Once the MAC is tied to your line, restart the app and the channels appear.",
+    "type": "p"
+   },
+   {
+    "text": "The MAC belongs to the app, not the TV, so reinstalling the app or switching to a different player on the same set can change it - and a changed MAC means the line stops working until the new one is sent in. That is the most common reason a Smart TV login dies overnight after an app update. Send the fresh MAC, wait for the reply, restart the app, and the portal loads again.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Why your IPTV Trends login fails - and the fix for each",
+    "type": "h"
+   },
+   {
+    "level": 3,
+    "text": "A stray space or a wrong letter",
+    "type": "h"
+   },
+   {
+    "text": "Most failed logins come from typing. A space copied from the end of the server address, a capital letter typed as lower case, or a 0 read as an O will all block the sign-in, and the app answers with the same flat error for each of them. Paste the three fields straight from WhatsApp instead of typing them, then check the start and end of each box for a blank space - Android keyboards add one after a paste more often than people expect. If the login still fails, delete all three boxes and paste them again, one at a time.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "The address, the port, and http against https",
+    "type": "h"
+   },
+   {
+    "text": "The server address has to be whole. Leave off the port number and the player reaches the right server on the wrong door; swap http for https, or the other way round, and the handshake fails before it starts. Copy the address exactly as sent, port included, and do not add a trailing slash or a path after it. Some players hide the port inside the address box and others ask for it in a separate field - either way, the digits after the colon have to match the message.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "A plan that has run out",
+    "type": "h"
+   },
+   {
+    "text": "A login that worked last week and fails today, with the same details, usually means the plan has ended. Check the expiry date in your WhatsApp message first - the date is printed there. Renewal keeps the same three fields in most cases, and the prices are the same as the rest of the service: Premium at $19.99 for one month, $49.99 for three months, $79.99 for six months, or $99.99 for twelve months, with two-device plans at $159.99, three-device at $224.99, and four-device at $269.99. Basic plans run $14.99, $24.99, $39.99, and $59.99 for the same lengths, with two-device at $109.99, three-device at $159.99, and four-device at $199.99. If the date is still in the future and the login fails, send the username on WhatsApp and ask for the line to be checked.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "When it works on one device but not the other",
+    "type": "h"
+   },
+   {
+    "text": "A login that signs in on the phone and fails on the TV is rarely a wrong password - the fields are the same on both screens. The usual cause is the device limit: a one-device plan allows one active stream, and a second sign-in gets refused while the first is still connected. Check whether the other device is still logged in or still playing in the background, close the player there, wait a short while, and try the second device again. A fresh install on the second device can also carry an old cached playlist, so clear the app data and enter the three fields again from scratch.",
+    "type": "p"
+   },
+   {
+    "text": "Test both devices on the same Wi-Fi before blaming the service. A phone on mobile data and a TV on home broadband take different routes to the server, and a hotel or office network can block the port the stream needs while home Wi-Fi sails through. If the login works on one network and not the other, the network is the fault, not the details. Readers weighing a second screen can read how the free trial works in our [IPTV Trends free trial guide](/blog/iptv-trends-free-trial) - the trial covers one device, so it is a clean way to test a new screen before paying for a multi-device plan.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Close the player on the first device, then sign in on the second",
+     "Paste the three fields again - never retype them from memory",
+     "Put both devices on the same Wi-Fi and try again",
+     "Clear the app data on the device that fails and set it up fresh",
+     "Check the expiry date in the WhatsApp message before anything else"
+    ],
+    "type": "list"
+   },
+   {
+    "text": "Still deciding? Try IPTV Trends free for 24 hours before you pay anything. Send 'hello iptv-trends-tv.com, I want to start my 24-hour free trial.' on WhatsApp to +212 604 034 330 and your login details arrive in the same chat - then follow this guide to sign in on your Firestick, phone, or Smart TV and see the full channel list for yourself.",
+    "type": "trial"
+   }
+  ],
+  "date": "2026-12-02",
+  "faq": [
+   {
+    "a": "In most cases the details are mistyped. A stray space, a wrong letter case, a missing port, or an expired plan will all block the sign-in. Paste the server URL, username, and password straight from the WhatsApp message, check for a space at the end of each box, and confirm the port number is included. If the same details worked before and fail now, check the expiry date in the message - a plan that has run out refuses every login until it is renewed.",
+    "q": "Why does my IPTV Trends login keep failing?"
+   },
+   {
+    "a": "They arrive on WhatsApp from +212 604 034 330 after you sign up, in the same message as the server address and your plan dates. There is no separate account page to recover them from, so keep that message saved. If you lost it, send a message to the same number with your name and the details you signed up with, and the login can be sent again.",
+    "q": "Where do I get my IPTV Trends username and password?"
+   },
+   {
+    "a": "The server URL, the username, and the password. The server URL tells the player where to connect and ends with a port number such as :8080. The username names your line on the server, and the password proves the line is yours. All three must be entered exactly as sent - change one character and the login fails.",
+    "q": "What are the three Xtream Codes fields?"
+   },
+   {
+    "a": "Yes. The M3U link is a single address that points at your channel list, and it works in players such as VLC and Kodi that have no Xtream option. Xtream is the better choice where it is offered, because it carries the channel groups, logos, and programme guide in one step, while M3U often needs the guide link added by hand.",
+    "q": "Can I use an M3U playlist instead of Xtream Codes?"
+   },
+   {
+    "a": "That depends on your plan. A one-device plan allows one active stream, so a second device gets refused while the first is still connected. Multi-device plans cover two, three, or four screens: Premium two-device is $159.99 for twelve months, three-device $224.99, and four-device $269.99. Basic multi-device plans are $109.99, $159.99, and $199.99 for the same lengths.",
+    "q": "Can I log in to IPTV Trends on a second device?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-trends-tv-21.jpg",
+  "intent": "informational",
+  "keyword": "iptv trends login guide",
+  "metaDescription": "Learn to log in to IPTV Trends with Xtream Codes: server URL, username and password, TiviMate and IPTV Smarters steps, M3U help, and fixes for failed logins.",
+  "metaTitle": "IPTV Trends Login Guide 2026",
+  "quick": "Logging in to IPTV Trends takes three details: a server URL, a username, and a password. Those three arrive on WhatsApp at +212 604 034 330 after you sign up, and they work in any player that supports the Xtream Codes API - TiviMate and IPTV Smarters Pro are the two most common. Open the app, choose Xtream Codes API as the login type, paste the server address exactly as sent, add the username and password, and the channels, films, and series load after a short wait. If the login fails, the cause is usually a stray space, a wrong letter case, a missing port, or a plan that has run out.",
+  "slug": "iptv-trends-login-guide",
+  "source": "iptv-trends-tv.com",
+  "title": "IPTV Trends Login Guide: Xtream Codes, Step by Step"
+ },
+ {
+  "blocks": [
+   {
+    "level": 2,
+    "text": "What an EPG Actually Is — and Where It Comes From",
+    "type": "h"
+   },
+   {
+    "text": "An EPG is the programme guide that sits behind the channel list: the grid of show names and start times you scroll through before picking something to watch. IPTV players do not invent it. They download it as a data file, most often in a format called XMLTV, and match each entry to a channel by an ID the industry calls a tvg-id. When the match works, you see the name of the match on ESPN, the film starting at nine on a movie channel, and the news bulletin coming up on the hour. When the match fails, the channel still plays, but the row next to it stays empty.",
+    "type": "p"
+   },
+   {
+    "text": "How that file reaches your screen depends on the login type you were given. An Xtream Codes login hands the player three things in one go: the server address, your username and password, and the guide address. TiviMate and IPTV Smarters Pro both know how to ask the server for the guide once the playlist is in, so in most cases the listings fill in by themselves after the first channel load. An M3U link is different. It is only a text list of channels, and it carries no guide with it. Your player needs a second address, the EPG URL, typed in separately. Skip that step and the guide stays blank no matter how many times you restart the app. If you are not sure which type of login you have, look at what you were sent: a server address plus a username and password means Xtream Codes, while a single link ending in .m3u means M3U. The full range of channels the guide covers is listed on the site, and the [IPTV Trends channels list](/blog/iptv-trends-channels-list) is a good place to check whether the channel you want is even in the package before you spend an evening chasing a listing that was never there.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "iptv trends epg setup in TiviMate, Step by Step",
+    "type": "h"
+   },
+   {
+    "text": "TiviMate is the player most IPTV Trends viewers end up using, and it has the best guide of any app on Android TV, Fire TV and phones. It does take a few minutes to set up properly, though, and the settings are spread across two menus, which is where people get lost. Start with the playlist already added and working — channels playing, even without a guide — then follow the steps below. Do the whole thing once, slowly, and the guide will look after itself from then on.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Open TiviMate, go to Settings, then Playlists, and tap the IPTV Trends playlist you already added.",
+     "Open EPG sources. If you logged in with Xtream Codes, you should see a guide source already listed there — leave it alone and move on. If the list is empty, tap Add source and paste in the EPG URL you were sent with your login details.",
+     "Go back to Settings, then EPG, and set Update EPG to run automatically. Every 12 hours is a sensible choice: often enough that the guide never runs dry, but not so often that the app is always downloading in the background.",
+     "Still in Settings, then EPG, tap Update EPG now to start a manual download. The first one is the slow one, so give it time and do not close the app.",
+     "Once the download finishes, open the TV guide, scroll to a channel you know — a sports channel showing a live match is a good test — and check that real programme names appear."
+    ],
+    "type": "list"
+   },
+   {
+    "text": "Two details in TiviMate trip people up. The first is the EPG source assignment: a playlist can have more than one guide source, and the app uses the one marked as assigned. If you pasted a URL but the guide stayed empty, open the playlist settings again, tap the source, and make sure it is assigned to that playlist rather than sitting there unused. The second is the update schedule. TiviMate only refreshes the guide when the app is open or running in the background on your device, so a stick that was unplugged for a week will show a stale guide until it has had a few minutes online. Open the app, let it update, and the grid fills back in. A rough rule of thumb: if the guide looks right on the channels at the top of the list but thin further down, the download is still running, not broken.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Setting Up the Same Guide in IPTV Smarters Pro",
+    "type": "h"
+   },
+   {
+    "text": "IPTV Smarters Pro handles the guide in its own way, and it is a little more forgiving than TiviMate for first-time setup. When you add a user with the Xtream Codes API option — server address, username, password — the app asks the server for the guide during the same login step, and the EPG tab starts filling in on its own. You do not need to type any extra address. The one job left is to keep it fresh: open Settings, then EPG, and set the app to update the guide automatically. Then leave the app open for a few minutes on first use, because the download for a large channel list can take a while on a slow connection.",
+    "type": "p"
+   },
+   {
+    "text": "With an M3U link, Smarters Pro needs the extra step. Add the playlist first, then go to Settings and look for the EPG section, where there is a field for the EPG URL. Paste the address there, save it, and run the update by hand the first time. The app will tell you it is downloading; let it finish before you judge the result. A half-finished first download is the most common reason the guide looks patchy on day one: the channels at the top of the list got their listings, the rest did not yet. If the picture stutters while the guide is downloading on an older Fire Stick, that is the device working hard, not a broken service — the [IPTV Trends buffering fix](/blog/iptv-trends-buffering-fix) walks through the settings that calm a struggling stick down, and most of them also help the guide download finish faster because the app is not fighting the video stream for the same weak connection.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Reading the Guide Like a Regular TV Listing",
+    "type": "h"
+   },
+   {
+    "text": "Once the listings are in, the guide works the way a cable or satellite guide works, and the fastest way to get value out of it is to stop scrolling the full channel list. Mark the channels you actually watch as favourites first. On TiviMate, long-press a channel and add it to a favourites group; on Smarters Pro, use the star on the channel row. Your favourites group then becomes the guide you check every evening, instead of a wall of thousands of channels you will never open. A small group of twenty or thirty channels is far more useful than the full list, and the guide loads faster when it only has to show the rows you care about.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Now and next, reminders and catch-up",
+    "type": "h"
+   },
+   {
+    "text": "The guide has three jobs beyond showing what is on. The first is now and next: the strip at the top of the player that tells you what is playing and what follows, so you can decide whether to stay or switch without opening the full grid. The second is reminders. Tap a programme starting later — a Champions League kick-off at 21:00, a film at 22:30 — and the app can nudge you when it starts. The third is catch-up, where the provider supports it. Channels with catch-up show a small marker on past programmes, and selecting one replays it from the start. Catch-up is not on every channel, and the guide is the honest way to tell: if a past programme can be selected, catch-up is there; if the row is greyed out, it is not. The sports section is where the guide earns its keep most nights, because kick-off times shift and a match listed for 20:45 does not always start at 20:45 — the [IPTV Trends sports channels](/blog/iptv-trends-sports-channels) page lists the main sports channels, so you can check the guide against the right channel instead of guessing which of three ESPN feeds has the game.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Five Guide Problems and How to Fix Each One",
+    "type": "h"
+   },
+   {
+    "text": "Most guide trouble comes down to five causes, and they look different enough that you can usually tell which one you have from the screen in front of you. Work through them in order: check the easy ones first, and only ask for help once you have ruled them out, because the fix for a wrong clock is on your device, not on the server.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "1. The guide is blank on every channel",
+    "type": "h"
+   },
+   {
+    "text": "A guide that is empty everywhere means the player never got a guide file at all. With Xtream Codes, remove the playlist and add it again, exactly as it was sent, then wait for the first download to finish. With M3U, the EPG URL is missing or mistyped — a single wrong character breaks it — so delete the source, paste the address again, and run a manual update. If you were never sent an EPG URL, that is the moment to ask for one; the address is part of the service, not something to guess.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "2. Some channels show 'No information' while others work",
+    "type": "h"
+   },
+   {
+    "text": "This is the classic tvg-id mismatch. The guide file lists programmes under channel IDs, and your playlist lists channels under its own IDs. Where the two match, listings appear; where they do not, the row stays empty even though the channel plays fine. It is most common on smaller or regional channels, and on sports feeds that change names between seasons. The fix is a fresh playlist update: the provider updates the ID mapping when channels move, and your app only picks that up when it reloads the playlist. In TiviMate, that is Settings, then Playlists, then Update playlist. If the same channels are still blank after a reload, note the exact channel names and send them over — that is a mapping fix on the provider side, and it helps to have the names written down rather than described from memory.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "3. Programmes are shifted by an hour",
+    "type": "h"
+   },
+   {
+    "text": "A guide that is right but one hour out — or two hours out after the clocks change — is almost always the device clock or time zone. The guide file carries times in a standard format, and the player converts them using the time zone on your TV stick, box or phone. If that is set to the wrong zone, or the device is still on summer time in winter, every programme shifts by the same amount. Open the device settings, set the time zone to automatic, and confirm the clock shows the right local time. Then force an EPG update in the player so it redraws the grid with the corrected zone. This one catches people twice a year, in March and October, when the clocks change and a box that was set by hand does not move with them.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "4. The guide stops after tonight",
+    "type": "h"
+   },
+   {
+    "text": "Guides are not endless. Most providers send between one and three days of listings, and some players only show what has been downloaded so far. If your guide ends at midnight, check the automatic update setting first: if updates are off, the app only has what it downloaded the day you set it up, and it will never grow past that. Switch automatic updates on, run one manual update, and check again the next morning. If the guide still only covers today after a fresh update, the feed itself may only carry a day of data, and that is a limit of the source rather than a fault in your setup. Either way, a guide that covers tonight is enough to watch tonight — the missing days are an annoyance, not a reason to reinstall everything.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "5. The first download is painfully slow",
+    "type": "h"
+   },
+   {
+    "text": "A first download on a big list — the full package runs to tens of thousands of channels — is a large file, and on a Fire Stick or an older Android box it can take ten minutes or more. The app looks frozen while it works through the file, and the temptation is to close it and start again, which only restarts the same slow job from zero. Leave it alone. Keep the app in the foreground, keep the device awake, and let the progress finish. After the first download, updates are small: only the new day gets added, so the daily refresh takes seconds. If the download still will not finish, try it on a phone on the same Wi-Fi first. If the phone fills the guide quickly and the stick does not, the stick is the bottleneck — its storage may be nearly full, which slows every download the app tries to do.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "EPG With M3U vs Xtream Codes: What Changes",
+    "type": "h"
+   },
+   {
+    "text": "The choice between M3U and Xtream Codes decides how much of this setup you do by hand. Neither is better in picture quality — the streams are the same — but the guide is where the difference shows up every day. The table below sets out what changes, so you can pick the login type that matches how much fiddling you are willing to do.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Login type",
+      "Guide setup",
+      "What you do by hand",
+      "Best for"
+     ],
+     [
+      "Xtream Codes",
+      "Guide arrives with the login",
+      "Switch on automatic updates",
+      "TiviMate and Smarters Pro users who want it to just work"
+     ],
+     [
+      "M3U link",
+      "Guide needs a separate EPG URL",
+      "Paste the EPG URL, assign the source, update by hand first",
+      "Players that only take M3U, or a second app on another device"
+     ],
+     [
+      "M3U without EPG URL",
+      "No guide at all",
+      "Ask for the EPG URL or switch login type",
+      "Nobody — request the guide address before watching"
+     ],
+     [
+      "Either, after setup",
+      "Daily refresh keeps 1–3 days ahead",
+      "Check the clock after time changes",
+      "Everyday viewing once the first download is done"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "text": "One more practical note: the two login types can live side by side. Plenty of households run Xtream Codes on the main TV and an M3U link on a bedroom stick or a phone, and the guide on each device is set up independently. That also means a guide problem on one device does not prove a problem on the other. If the living room guide is blank and the phone guide is fine, the fault sits in the living room app, not in the service, and reinstalling the playlist on that one device is the fix.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "When to Ask for the EPG URL on WhatsApp",
+    "type": "h"
+   },
+   {
+    "text": "Ask for help when you have checked the things on your side and the guide still will not come in. The short list is: you were never sent an EPG URL and you use M3U; the guide is blank everywhere after a playlist reload and a manual update; the same channels show no listings for more than a day after a reload; or the guide is shifted by an hour even though the device clock and time zone are right. When you write, include the player you use, the login type, and the exact channel names that are blank. That is enough to tell a mapping problem from a missing URL without a long back-and-forth. The WhatsApp number is +212 604 034 330, and the message that starts the conversation is the trial message the site uses everywhere: hello iptv-trends-tv.com, I want to start my 24-hour free trial.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Check the device clock and time zone are set to automatic before anything else — it fixes the one-hour shift in a minute.",
+     "Run one manual EPG update after any playlist change, and give the first download time to finish.",
+     "Keep automatic updates on, every 12 hours, so the guide never runs dry overnight.",
+     "Write down the exact names of any channels that stay blank, and send those names when you ask for help."
+    ],
+    "type": "list"
+   },
+   {
+    "level": 2,
+    "text": "A Guide That Works Is a Habit, Not a One-Off Job",
+    "type": "h"
+   },
+   {
+    "text": "The honest truth about programme guides is that they are a small daily habit rather than a setting you touch once and forget. The first setup takes ten minutes and a little patience. After that, the work is tiny: leave automatic updates on, glance at the clock when the seasons change, and reload the playlist when channels move. Do that, and the guide becomes the thing it was meant to be — a quick look at what is on, a tap on the match you want, and no more guessing which channel has the game. If the guide still fights you after a reload and a manual update, the service side is the next place to look, and a short message with the channel names gets that sorted faster than reinstalling the app a third time.",
+    "type": "p"
+   },
+   {
+    "text": "Want to check the guide on your own screen before paying anything? Start the free 24-hour trial and set the EPG up in TiviMate or IPTV Smarters Pro tonight — if the listings fill in and the channels you watch are there, you have your answer. Send this message on WhatsApp to +212 604 034 330: hello iptv-trends-tv.com, I want to start my 24-hour free trial. Premium plans run $19.99 for 1 month, $49.99 for 3 months, $79.99 for 6 months and $99.99 for 12 months, with 2-device at $159.99, 3-device at $224.99 and 4-device at $269.99; Basic plans are $14.99, $24.99, $39.99 and $59.99, with 2-device at $109.99, 3-device at $159.99 and 4-device at $199.99.",
+    "type": "trial"
+   }
+  ],
+  "date": "2026-12-02",
+  "faq": [
+   {
+    "a": "A guide that is blank everywhere means the player never received a guide file. With an Xtream Codes login, remove the playlist and add it again, then wait for the first download to finish. With an M3U link, the EPG URL is usually missing or mistyped — delete the source, paste the address again, and run a manual update. If you were never sent an EPG URL, ask for one on WhatsApp, because the guide cannot appear without it.",
+    "q": "Why is my IPTV Trends EPG blank on every channel?"
+   },
+   {
+    "a": "This is a tvg-id mismatch: the guide file and your playlist use different IDs for the same channel, so the player cannot match the listings to the channel. Reload the playlist so the app picks up the latest channel mapping, then run a manual EPG update. It is most common on smaller channels and sports feeds that change names between seasons. If the same channels stay blank after a reload, send their exact names over WhatsApp so the mapping can be fixed.",
+    "q": "Why do some channels show 'No information' while others work fine?"
+   },
+   {
+    "a": "The guide file carries times in a standard format and your player converts them using the time zone on your device. If the device is set to the wrong zone, or it did not move when the clocks changed in March or October, every programme shifts by the same amount. Set the device time zone to automatic, confirm the clock shows the right local time, then force an EPG update in the player so the grid redraws with the corrected zone.",
+    "q": "Why are programmes an hour early or late in the IPTV Trends guide?"
+   },
+   {
+    "a": "Most providers send one to three days of listings, and your player only shows what it has downloaded. If automatic updates are off, the app still holds only the first download from the day you set it up. Switch automatic updates on, run one manual update, and check again the next morning. If the guide still covers only today after a fresh update, the feed itself may carry just a day of data, which is a limit of the source rather than a fault in your setup.",
+    "q": "Why does my guide only cover today and stop after tonight?"
+   },
+   {
+    "a": "Yes, but you need the separate EPG URL. An M3U link carries only the channel list, so open the EPG settings in your player, paste the EPG URL, assign it to the playlist, and run a manual update first. Xtream Codes is simpler because the guide arrives with the login and needs no extra address. If you were not sent an EPG URL with your M3U link, ask for it on WhatsApp at +212 604 034 330 before setting the guide up.",
+    "q": "Can I use the IPTV Trends EPG with an M3U link instead of Xtream Codes?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-trends-tv-22.jpg",
+  "intent": "informational",
+  "keyword": "iptv trends epg setup",
+  "metaDescription": "Set up the IPTV Trends EPG in TiviMate and IPTV Smarters Pro, fix blank guides, wrong times and missing listings, and keep your TV guide working every night.",
+  "metaTitle": "IPTV Trends EPG Setup Guide 2026",
+  "quick": "iptv trends epg setup is straightforward: open your player, point it at the right guide source, and let it download the listings. With an Xtream Codes login, TiviMate and IPTV Smarters Pro fetch the guide on their own once the playlist is added. With an M3U link, you add the EPG URL by hand in the EPG settings, then run a manual update and wait for the first download to finish. After that, switch on automatic updates so the guide refreshes every day, check that your device clock and time zone are right, and any channel that still shows no listings usually has a mismatched channel ID that needs a fresh playlist update.",
+  "slug": "iptv-trends-epg-setup",
+  "source": "iptv-trends-tv.com",
+  "title": "IPTV Trends EPG Setup: A TV Guide That Actually Works"
+ },
+ {
+  "blocks": [
+   {
+    "level": 2,
+    "text": "iptv trends on android tv: what you need before you start",
+    "type": "h"
+   },
+   {
+    "text": "IPTV Trends on Android TV is not a single app you download from the Play Store. It is a service, and it plays through a separate player app that you install on the television. That split confuses plenty of people at first, because they search the Play Store for IPTV Trends, find nothing with that name, and assume the service does not work on their TV. It does work. You just need two things: a player, and the login details that arrive after you order. The player is free to install. The login details are three lines of text, a server address, a username and a password, known as Xtream Codes. Type them in once and the player pulls in every channel, every film and the full TV guide by itself.",
+    "type": "p"
+   },
+   {
+    "text": "Before you touch the remote, check three things. First, your television needs Android TV or Google TV, not the older smart TV systems from Samsung or LG, which run Tizen and webOS and cannot run these players. Second, you need a stable connection. A wired Ethernet cable beats Wi-Fi every time for live television, and if your router sits in another room, a powerline adapter or a mesh node near the TV is worth the small cost. Third, keep your login email open on your phone while you set up. The Xtream Codes details are long strings of letters and numbers, and reading them off a phone screen is far easier than guessing them from memory.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Which Android TV Devices Run IPTV Trends",
+    "type": "h"
+   },
+   {
+    "text": "Almost every television sold with Android TV or Google TV since 2020 runs IPTV Trends without trouble. Sony Bravia models, TCL sets, Hisense televisions and Philips Android TVs all ship with the Google Play Store built in, so installing a player takes about two minutes. The same goes for streaming boxes and sticks: the Nvidia Shield TV and Shield TV Pro, Chromecast with Google TV, the Xiaomi Mi Box S and the Walmart onn. 4K streaming box all handle the service well. The Shield is the strongest of the bunch, with a faster chip and a proper Ethernet port on the Pro model, which shows up as smoother channel switching and quicker guide loading on a big screen.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Sony, TCL, Hisense and Philips televisions",
+    "type": "h"
+   },
+   {
+    "text": "On a Sony Bravia, press the Home button, open the Google Play Store, and search for TiviMate. The same steps work on TCL, Hisense and Philips sets, though the remote layout changes a little from brand to brand. One detail catches people out: some older Sony and Philips models run an early version of Android TV, and the Play Store on those sets sometimes hides newer apps. If TiviMate does not appear in search results, IPTV Smarters Pro is the fallback, and it shows up on practically every Android TV ever sold. Both players do the same job. TiviMate looks better and feels faster on a television, while Smarters Pro is the simpler of the two to set up for the first time.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Nvidia Shield, Chromecast, Mi Box and onn. boxes",
+    "type": "h"
+   },
+   {
+    "text": "Boxes and sticks give an older television a second life. A Chromecast with Google TV plugged into a ten-year-old set turns it into a full Android TV, and the setup is identical to a built-in system. The Xiaomi Mi Box S is cheap and does the job, though its remote feels light and its Wi-Fi chip struggles with 4K on a weak signal. The onn. 4K box from Walmart is the surprise of the group: it costs very little, runs clean Google TV, and plays 4K streams without complaint. The Shield remains the pick for anyone who watches a lot of sport, because its processor keeps the picture steady during fast movement and its AI upscaling makes older channels look sharper on a 65-inch screen.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "TiviMate or IPTV Smarters Pro: Picking the Right Player",
+    "type": "h"
+   },
+   {
+    "text": "TiviMate is the player most Android TV owners end up with, and for good reason. Its interface was built for a television remote, not a touchscreen, so the guide fills the whole screen, channel groups sit in a clean sidebar, and the catch-up menu is one click away. The free version covers the basics, and the paid premium version, a small one-off payment inside the app, adds multiple playlists, favourites that sync, and recording. IPTV Smarters Pro is the other main choice. It looks more like a phone app stretched onto a television, but it asks fewer questions during setup, it handles the Xtream Codes login in a single screen, and it runs on televisions where TiviMate refuses to appear. If you want the best-looking guide and you watch every day, pick TiviMate. If you want the fastest first setup, or your TV is an older model, pick Smarters Pro.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Player",
+      "Cost",
+      "Best for",
+      "Guide and favourites"
+     ],
+     [
+      "TiviMate",
+      "Free, premium is a small one-off payment",
+      "Daily viewing on Android TV",
+      "Full-screen guide, favourites sync, recording"
+     ],
+     [
+      "IPTV Smarters Pro",
+      "Free",
+      "First setup and older TVs",
+      "Simple guide, favourites, multi-screen view"
+     ],
+     [
+      "Built-in TV apps",
+      "Varies",
+      "Quick test only",
+      "Basic guide, limited favourites"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "level": 2,
+    "text": "How to Install and Log In with Xtream Codes",
+    "type": "h"
+   },
+   {
+    "text": "The whole install takes about ten minutes from a cold start, and most of that is typing. Start on the television home screen, open the Google Play Store, and search for TiviMate or IPTV Smarters Pro. Install it, open it, and choose the Xtream Codes login option. This is the step where people go wrong: the app offers several login types, including M3U playlist and a manual portal address, and picking the wrong one leads to error messages that say nothing useful. Choose Xtream Codes API. It asks for three fields, and only three. The server address starts with http and ends with a port number. The username and password are the ones in your order email. Type them exactly, including capitals, and do not add spaces at the end.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Open the Google Play Store on your Android TV and install TiviMate or IPTV Smarters Pro.",
+     "Open the player and choose Add Playlist, then pick Xtream Codes API as the login type.",
+     "Enter the server address, username and password from your order email, exactly as written.",
+     "Give the playlist a name, such as IPTV Trends, and let the app load the channels.",
+     "Wait for the TV guide to finish downloading before changing channels, so the listings fill in.",
+     "Open Settings, then EPG, and set the guide to update once a day, usually overnight.",
+     "Add your favourite channels to a favourites group so the family finds them in one place."
+    ],
+    "type": "list"
+   },
+   {
+    "text": "After the login, the player downloads the channel list first and the programme guide second. The guide is the slow part. On a fresh install it can take two or three minutes, and the screen may show empty slots or the words no information while it works. Leave it alone. Switching channels during the download interrupts it and leaves gaps in the listings. Once the guide is full, pick a channel and let it play for a minute. If the picture holds steady, the setup is done. If you came from a Firestick, the process will feel familiar, and the [Firestick setup guide](/blog/iptv-trends-firestick-setup) covers the same login on Amazon hardware for anyone running both devices in one house.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Setting Up the Guide, Favourites and Catch-Up",
+    "type": "h"
+   },
+   {
+    "text": "A good setup is not just channels. It is the guide, the favourites and the catch-up menu working together, so the television feels like a normal cable box instead of a long list of names. In TiviMate, open Settings, then TV Guide, and set the update interval to once a day. Then open the channel list, long-press the OK button on any channel, and add it to favourites. Do this for the ten or fifteen channels your household actually watches: the news channel in the morning, the sports channels at the weekend, the film channels in the evening. A favourites group with fifteen channels beats a list of thousands every single time. Parents can also lock groups they do not want children opening, using the parental control setting in the player.",
+    "type": "p"
+   },
+   {
+    "text": "Catch-up is the feature people forget to set up and then miss. Not every channel carries it, but the main ones do, and it lets you rewind a programme that started an hour ago without recording anything. In TiviMate, open a channel in the guide, press left on a programme that already aired, and the player offers to play it from the start. In Smarters Pro, the catch-up section sits in the main menu. If a programme shows no catch-up option, that channel simply does not carry it, and no setting changes that. The film and series sections need no setup at all: they appear as their own menus, with posters, years and short descriptions, and they play on demand like any streaming app.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "4K Picture Settings and Remote-Control Shortcuts",
+    "type": "h"
+   },
+   {
+    "text": "IPTV Trends carries 4K streams, but the television decides whether you actually see them in 4K. Open the TV settings, not the player settings, and check the HDMI input your box uses, if you use a box at all. A Chromecast or Shield plugged into an older HDMI port may sit on a setting that caps the output at 1080p. Switch the input to the enhanced or 4K mode, then open the player and play a 4K channel. Press the info button or open the player statistics to confirm the stream resolution. On the television itself, turn off motion smoothing for sport, because it makes the ball smear across the screen, and set the picture mode to Cinema or Movie for films. Leave the sharpness slider near the middle: pushing it to the top adds noise around text and faces.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "OK button: press once to open the channel list, long-press to open channel options.",
+     "Guide button or long-press Back: jump straight to the TV guide from any channel.",
+     "Number keys: type a channel number to jump directly, if your remote has a keypad.",
+     "Play and pause: pause live TV for a few minutes, then resume where you left off.",
+     "Up and down arrows: move through channels in the current group without opening the list.",
+     "Back button: press once to return to the previous channel, twice to leave the player."
+    ],
+    "type": "list"
+   },
+   {
+    "level": 2,
+    "text": "Fixing the Most Common Problems",
+    "type": "h"
+   },
+   {
+    "text": "Four problems account for nearly every complaint about IPTV Trends on Android TV, and all four have simple fixes. The first is the missing app: TiviMate or Smarters Pro does not appear in the Play Store on some televisions. That usually means the TV runs an old Android TV version or the Play Store region differs from the account region. Update the TV software first, then search again. If the app still does not appear, install Smarters Pro instead, or sideload the player from a USB stick using the Downloader app on a Fire device or the file manager on the TV itself. The second problem is buffering, and it is almost always the connection, not the service. Move the TV to Ethernet, or move the router closer, and test again before changing any setting.",
+    "type": "p"
+   },
+   {
+    "text": "The third problem is audio out of sync, where lips move a fraction of a second before the words arrive. In TiviMate, open the playback settings during a stream and adjust the audio delay in small steps until the picture and sound line up. On some Sony and TCL sets, the television sound processing causes the lag, and switching the TV audio output from Dolby to PCM, or turning off the sound enhancement mode, clears it. The fourth problem is a blank guide after install. That means the guide data has not finished downloading, or the guide update failed. Open the player settings, find the EPG section, and run a manual update. If the guide stays blank after a manual update, remove the playlist and add it again with the same Xtream Codes details, then wait the full three minutes before judging the result.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "One Login on the TV, Phone and Firestick",
+    "type": "h"
+   },
+   {
+    "text": "The same Xtream Codes login works on every screen in the house, and the only question is how many screens can play at the same time. A single-device plan covers one screen. The multi-device plans cover two, three or four screens at once, and the price rises with each extra screen. Premium runs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months, with two devices at $159.99, three at $224.99 and four at $269.99 for the year. Basic runs $14.99, $24.99, $39.99 and $59.99 for the same lengths, with two devices at $109.99, three at $159.99 and four at $199.99. The login is identical on each device: same server address, same username, same password. Install TiviMate or Smarters Pro on the phone from the Play Store, enter the same details, and the channels appear. The [multi-device plans](/blog/iptv-trends-multi-device) page explains which plan fits a household with a TV in the living room and a Firestick in the bedroom, and the setup on each extra device takes the same ten minutes as the first.",
+    "type": "p"
+   },
+   {
+    "text": "A practical tip for families: give each device its own favourites. The living room TV gets the news and sport channels, the bedroom Firestick gets films and series, and the phone gets a short list for watching away from home. The players keep their favourites separately, so one person's list never clutters another's. If two people watch at once on a plan that covers one screen, the second login knocks the first one off, which is the sign to move up a plan rather than a fault in the app. Support on WhatsApp at +212 604 034 330 can check which plan a login sits on and move it up without a fresh install.",
+    "type": "p"
+   },
+   {
+    "text": "Not sure yet? Try the full service free for 24 hours before you pay anything. Send a WhatsApp message to +212 604 034 330 saying 'hello iptv-trends-tv.com, I want to start my 24-hour free trial.' and you will get the login details to test on your Android TV, phone and Firestick. Check the picture, the guide and the channels you actually watch, then decide. The [free trial](/blog/iptv-trends-free-trial) page explains exactly what the trial includes and how it starts.",
+    "type": "trial"
+   }
+  ],
+  "date": "2026-12-02",
+  "faq": [
+   {
+    "a": "TiviMate is the best choice for most Android TV owners because its guide and menus were built for a television remote, and it handles favourites, catch-up and recording well. IPTV Smarters Pro is the simpler fallback and the better pick for older televisions where TiviMate does not appear in the Play Store. Both players use the same Xtream Codes login, so you can switch between them without ordering anything new.",
+    "q": "Which app should I install for IPTV Trends on Android TV?"
+   },
+   {
+    "a": "Yes. Sony Bravia, TCL, Hisense and Philips televisions with Android TV or Google TV all run IPTV Trends through TiviMate or IPTV Smarters Pro from the Google Play Store. Samsung and LG televisions do not, because they run Tizen and webOS instead of Android TV, so those sets need a Chromecast with Google TV, a Firestick or an Android box plugged into an HDMI port.",
+    "q": "Does IPTV Trends work on Sony, Hisense and TCL televisions?"
+   },
+   {
+    "a": "The app is missing on some televisions because the TV runs an old Android TV version or the Play Store region on the account differs from the television region. Update the TV software first, then search again. If it still does not appear, install IPTV Smarters Pro, which shows up on nearly every Android TV, or sideload the player from a USB stick with the TV file manager.",
+    "q": "Why is TiviMate not in the Play Store on my TV?"
+   },
+   {
+    "a": "The service is the same and the login is identical. The difference is the hardware and the player. Android TV runs TiviMate or IPTV Smarters Pro from the Google Play Store, while the Firestick runs them from the Amazon Appstore or a sideload. The channel list, guide, prices and multi-device plans are the same on both, so one login covers the TV, the Firestick and the phone.",
+    "q": "Is IPTV Trends on Android TV different from the Firestick version?"
+   },
+   {
+    "a": "Yes, if the television is a 4K set and the HDMI input is set to its enhanced or 4K mode. Open the TV settings and check the input mode first, then play a 4K channel and confirm the resolution in the player statistics. A wired Ethernet connection helps, because 4K streams need more bandwidth than Wi-Fi in a weak-signal room can deliver, and turning off motion smoothing keeps sport looking natural.",
+    "q": "Can I watch IPTV Trends in 4K on Android TV?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-trends-tv-23.jpg",
+  "intent": "informational",
+  "keyword": "iptv trends on android tv",
+  "metaDescription": "Set up IPTV Trends on Android TV with TiviMate or Smarters Pro. Xtream Codes login steps, 4K picture settings, and fixes for buffering and blank guides.",
+  "metaTitle": "IPTV Trends on Android TV 2026",
+  "quick": "IPTV Trends works on Android TV through a player app such as TiviMate or IPTV Smarters Pro, both available from the Google Play Store on most televisions. You install the player, sign in with the Xtream Codes details sent to you after ordering, and the channel list and TV guide load straight into the app. Sony Bravia, TCL, Hisense, Philips, Nvidia Shield, Chromecast with Google TV, Xiaomi Mi Box and onn. televisions all run it, and the same login also works on a phone or a Firestick under the multi-device plans.",
+  "slug": "iptv-trends-android-tv-setup",
+  "source": "iptv-trends-tv.com",
+  "title": "IPTV Trends on Android TV: Setup, Apps and Fixes"
  }
 ]
