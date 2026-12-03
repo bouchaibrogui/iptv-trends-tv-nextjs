@@ -4316,5 +4316,929 @@
   "slug": "iptv-trends-android-tv-setup",
   "source": "iptv-trends-tv.com",
   "title": "IPTV Trends on Android TV: Setup, Apps and Fixes"
+ },
+ {
+  "slug": "iptv-trends-smart-tv-setup",
+  "title": "IPTV Trends on Smart TV: Samsung and LG Setup",
+  "keyword": "iptv trends on smart tv",
+  "metaTitle": "IPTV Trends on Smart TV Setup",
+  "metaDescription": "Set up IPTV Trends on Samsung and LG smart TVs: Smart IPTV and IBO Player install, MAC address, M3U upload on siptv.app/mylist, EPG, fixes, and prices.",
+  "date": "2026-12-03",
+  "image": "/blog-trends-tv-24.jpg",
+  "intent": "informational",
+  "source": "iptv-trends-tv.com",
+  "full": true,
+  "quick": "IPTV Trends on smart TV works through a third-party player app, because IPTV Trends has no app of its own. On a Samsung TV (Tizen) or an LG TV (webOS) you install Smart IPTV or IBO Player from the TV's own app store, write down the MAC address shown on the app's first screen, then upload your M3U playlist link on the player's website from a phone or computer — siptv.app/mylist for Smart IPTV. Restart the app and the channels and the TV guide load. Smart IPTV and IBO Player both ask for a small one-time activation fee per TV after a short free period, and that fee goes to the app's developer, not to IPTV Trends. Android TV sets from Sony, Philips and TCL take a different road: Google Play, TiviMate or IPTV Smarters, and an Xtream Codes login.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "iptv trends on smart tv: samsung and lg work differently from android tv"
+   },
+   {
+    "type": "p",
+    "text": "A Samsung TV and an LG TV look alike on the wall, and the remote feels familiar, but the software inside them is not the same as the Android TV on a Sony or a Philips set. Samsung runs Tizen. LG runs webOS. Neither system runs the Google Play Store, so the players IPTV viewers know best — TiviMate and the full IPTV Smarters Pro — simply are not there to install. That one fact decides the whole setup. Instead of signing in with a username and password inside the player, you install a player that reads a playlist link, and you hand that link to the player from a phone or a computer. The TV itself never types a password. It shows a MAC address, you paste a link on a website, and the channels arrive."
+   },
+   {
+    "type": "p",
+    "text": "Three players cover most Samsung and LG sets: Smart IPTV, IBO Player, and IPTV Smarters. Smart IPTV and IBO Player work the same way — install the app, read the MAC address off the first screen, upload your M3U link on the player's own site, restart the app. IPTV Smarters on LG works closer to the Android version, with a login screen inside the app. All three are made by companies that have nothing to do with IPTV Trends. IPTV Trends has no app of its own, on any TV, and anyone selling an 'official IPTV Trends app' is selling something else. Your plan is the playlist and the login details that arrive on WhatsApp. The player is only the frame that shows them."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "what you need before you touch the remote"
+   },
+   {
+    "type": "p",
+    "text": "The setup goes fastest when everything is ready before the TV is switched on. Start with the message that arrived on WhatsApp from +212 604 034 330 after signup. It holds the M3U playlist link, and often an EPG link beside it. Save the message and keep the phone nearby, because the link is long and typing it by hand on a TV remote is a slow way to make a mistake. The TV needs an internet connection, Wi-Fi or a cable, and a phone or computer on the same home network for the upload step. A pen helps too. The MAC address is twelve characters long, and writing it down beats walking back and forth to the TV."
+   },
+   {
+    "type": "list",
+    "items": [
+     "The M3U playlist link from your WhatsApp message — the full link, starting with http:// or https://",
+     "The EPG link, if one came with your plan, for the TV guide",
+     "Your TV connected to the internet, by Wi-Fi or an Ethernet cable",
+     "A phone or computer on the same home network, for the upload page",
+     "A pen and paper for the MAC address, exactly as the TV shows it"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "One more check before you start: look at the year on the back of the TV or in its settings menu. App availability changes by model year and by country, and a player that installs on a 2021 Samsung may not appear in the store on a 2018 set, or on the same model bought in a different country. If Smart IPTV does not show up in search, that is the store telling you it is not offered for that TV — try IBO Player or IPTV Smarters instead of fighting the search box."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "samsung tv setup with smart iptv"
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "finding smart iptv in the samsung apps tile"
+   },
+   {
+    "type": "p",
+    "text": "Press the Home button on the Samsung remote and open the Apps tile. Tap the search icon and type 'Smart IPTV'. The app's icon is a dark square with a white play mark — pick that one, not the lookalikes with similar names, and press Install. The download takes under a minute on a normal connection. Open the app straight away rather than going back to live TV, because the first screen is the one that matters: it shows the TV's MAC address in large text, and everything after this step depends on copying it right."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "writing down the mac address"
+   },
+   {
+    "type": "p",
+    "text": "The MAC address looks like six pairs of letters and numbers separated by colons — your TV shows its own string, and no two TVs share one. Write it down exactly, colons included, and double-check each pair before you put the pen away. This address is how the Smart IPTV website knows which TV the playlist belongs to. A single wrong character sends your channels to a TV that does not exist, and the app will sit empty with no error message to explain why. If the screen shows a different address after you switch the TV from Wi-Fi to a cable, that is normal — each connection has its own address, and the upload has to match the one the TV is using right now."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "uploading the playlist on siptv.app/mylist"
+   },
+   {
+    "type": "p",
+    "text": "Pick up your phone or open a laptop and go to siptv.app/mylist, the playlist page Smart IPTV runs for its own app. The page asks for two things: the MAC address and the playlist link. Type the MAC address from your note, paste the M3U link from your WhatsApp message into the playlist URL box, and press Add Link. If an EPG link came with your plan, paste it in the EPG box on the same page. Tick the boxes that keep your playlist and EPG saved, then press Send. The page confirms the upload in plain text. Nothing here asks for a username or a password, and nothing here costs anything — this step only tells the Smart IPTV service which playlist belongs to your TV."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "restarting the app and waiting for the guide"
+   },
+   {
+    "type": "p",
+    "text": "Go back to the TV, close Smart IPTV fully, and open it again. A restart is not optional: the app reads its playlist when it starts, and a playlist added while the app was open does not appear until the next launch. The channels load in groups — live TV first, then films and series — and the TV guide fills in behind them, group by group, over the next few minutes. If a group shows blank guide rows at first, leave the TV alone and let it finish; the guide data arrives slower than the channel names. A channel list that stays empty after a restart means the upload step missed something, and the fixes are listed near the end of this article."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "samsung tv setup with ibo player"
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "installing ibo player from the apps tile"
+   },
+   {
+    "type": "p",
+    "text": "IBO Player installs the same way, from the same Apps tile. Search for 'IBO Player', install it, and open it. If it does not appear in search on your model, the store has not listed it for that TV, and Smart IPTV or IPTV Smarters is the better try. Do not sideload anything from a USB stick to force it on; a player forced onto a TV it was not built for tends to crash on the channels that matter."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "the mac address and device key on the first screen"
+   },
+   {
+    "type": "p",
+    "text": "IBO Player's first screen shows two strings instead of one: the MAC address and a Device Key. Both are needed, and both belong to this TV only. The Device Key is a short code the IBO Player website uses to check that the person uploading a playlist is the person sitting in front of that TV. Write both down, exactly as shown, and keep them together — the website asks for them side by side, and the upload fails if the key belongs to a different TV. Like Smart IPTV, the MAC address on this screen follows the connection the TV is using, so check it again if you change from Wi-Fi to a cable."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "adding the playlist on the ibo player website"
+   },
+   {
+    "type": "p",
+    "text": "On your phone or computer, open the IBO Player playlist page — the address is printed on the app's first screen, under the Device Key. Enter the MAC address and the Device Key, paste the M3U link from your WhatsApp message, and save. The site also has a box for the EPG link if your plan sent one. Press save, then restart the app on the TV. IBO Player reads the playlist at launch, the same as Smart IPTV, and the channels appear in groups with the guide filling in after them. If the site says the Device Key is wrong, re-read it off the TV screen — a zero and the letter O are easy to mix up on a TV at arm's length."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "lg tv setup with smart iptv and iptv smarters"
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "installing a player from the lg content store"
+   },
+   {
+    "type": "p",
+    "text": "LG's store is called the LG Content Store, and it opens from the Home screen. Search for 'Smart IPTV' first — it is the most common pick on webOS, and the install works the same as on Samsung. If it is not listed for your model, search for 'IPTV Smarters' instead. The LG version of IPTV Smarters opens with a login screen rather than a MAC address page, which suits viewers who would rather type their Xtream Codes details once and be done. Either way, install only the app with the exact name and the developer's own listing. webOS does not let you install players from outside the store, so a name that looks close but is not quite right is a different app entirely."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "the same mac address upload, on webos"
+   },
+   {
+    "type": "p",
+    "text": "With Smart IPTV on an LG set, the steps are the same as on Samsung, and the same website does the work. Open the app, write down the MAC address from its first screen, go to siptv.app/mylist on a phone or computer, enter the address, paste the M3U link, add the EPG link if you have one, and restart the app. webOS keeps apps suspended in the background, so close the app fully before reopening — a half-closed app may show yesterday's playlist, or none at all. The guide fills in group by group, as it does on Samsung, and the same patience applies: channel names first, programme data a few minutes later."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "which player should you pick for your tv"
+   },
+   {
+    "type": "p",
+    "text": "The three players do the same job and charge in different ways, so the choice comes down to your TV and how you like to sign in. Smart IPTV suits viewers who want the M3U upload and nothing else. IBO Player suits the same viewers with a cleaner menu and a Device Key for security. IPTV Smarters suits viewers who want to type a username and password inside the app and never open a website. None of the three is made by IPTV Trends, and all three show the same channels once the playlist is in — the picture comes from your plan, not from the player."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player",
+      "Works on",
+      "How it signs in",
+      "Activation"
+     ],
+     [
+      "Smart IPTV",
+      "Samsung (Tizen) and LG (webOS)",
+      "MAC address + M3U upload on siptv.app/mylist",
+      "One-time fee per TV after a short free period"
+     ],
+     [
+      "IBO Player",
+      "Samsung (Tizen) and LG (webOS)",
+      "MAC address + Device Key + M3U upload on its website",
+      "One-time fee per TV after a short free period"
+     ],
+     [
+      "IPTV Smarters",
+      "LG (webOS), Android TV, phones",
+      "Xtream Codes login inside the app",
+      "Free to install; extra features are a separate paid version"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "If your TV is a Samsung, start with Smart IPTV and keep IBO Player as the backup. If it is an LG, try IPTV Smarters first when you would rather log in inside the app, and Smart IPTV when you would rather upload a link. A player that will not install is not a problem with your plan — it is the store saying that app is not offered for your model year or country."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "the activation fee nobody warns you about"
+   },
+   {
+    "type": "p",
+    "text": "Here is the part that catches new viewers out. Smart IPTV and IBO Player are free to install, and each one works free for a few days. Then the app asks for a small one-time activation fee for that TV, and the channels stop until it is paid. The fee goes to the company that built the player — it pays for the app, its servers, and the playlist service that ties your link to your MAC address. It is not part of your IPTV Trends plan, and paying it does not buy channels or add a month to your subscription. The amount is shown on the TV screen when the free period ends, and it is charged once per TV, not once a month."
+   },
+   {
+    "type": "p",
+    "text": "A second TV means a second activation fee, because the app is licensed to the television, not to your account. That is worth knowing before you put the same playlist on the bedroom TV and the living room TV — each set needs its own activation, and each set needs its own upload with its own MAC address. Keep the receipt or the confirmation email from the activation, and note which TV it belongs to. If the app is deleted and reinstalled on the same TV, the activation usually comes back on its own once the app reads the same MAC address, but the receipt is the proof if it does not. IPTV Smarters, by contrast, installs free and asks nothing per TV; its paid version adds features inside the app and is bought separately, through the store."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "android tv sets are the easy contrast"
+   },
+   {
+    "type": "p",
+    "text": "Sets from Sony, Philips, and TCL run Android TV or Google TV, and the setup there is a different story — shorter, and closer to a phone. Open the Google Play Store on the TV, install TiviMate or IPTV Smarters, and sign in with the three Xtream Codes details from your WhatsApp message: server address, username, and password. There is no MAC address to write down, no website to upload a link on, and no per-TV activation fee from the player. TiviMate's full version is bought separately inside the app, and IPTV Smarters works free with its own paid version for extra features. The channels and the guide load inside the player the moment the login succeeds."
+   },
+   {
+    "type": "p",
+    "text": "If you own both kinds of TV — a Samsung in the living room and a Sony in the bedroom, say — the same IPTV Trends plan can feed both, but each TV is set up on its own, in its own way, and a multi-device plan is what lets both watch at the same time. If you ever move to an Android TV or a Firestick, the same plan signs in with Xtream Codes instead of a playlist upload — our [IPTV Trends login guide](/blog/iptv-trends-login-guide) covers those three fields, step by step."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "when the channels do not appear after the upload"
+   },
+   {
+    "type": "p",
+    "text": "An empty channel list after an upload has a short list of usual causes, and they are all worth checking before you blame the plan. First, restart the app fully — the playlist is read at launch, and an app left open never sees the new upload. Second, open siptv.app/mylist again and check the MAC address letter by letter against the TV screen; a playlist tied to a mistyped address loads nowhere. Third, check the M3U link itself: it must be pasted whole, starting with http:// or https://, with no spaces at the start or the end and no missing characters where the phone's keyboard may have cut it short."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "the mac address changed after switching wi-fi and ethernet"
+   },
+   {
+    "type": "p",
+    "text": "The most confusing cause is also the most common. A TV has one MAC address for its Wi-Fi radio and a different one for its Ethernet port, and the playlist is tied to whichever address the TV showed when you uploaded it. Switch the TV from Wi-Fi to a cable — or the other way round — and the app shows a new MAC address, and the old upload stops matching. The fix is simple: read the new address off the app's first screen, open the upload page again, and add the playlist under the new address. The old entry can stay where it is; it harms nothing. From then on, keep the TV on the same connection you set it up with, and check the address first whenever the channels vanish after a network change."
+   },
+   {
+    "type": "p",
+    "text": "If the channels load but the picture stalls or drops, the player is rarely at fault. A playlist that arrives fine and then stutters points at the connection or the stream settings, and our [IPTV Trends buffering fix](/blog/iptv-trends-buffering-fix) walks through the settings that steady playback, from the wired connection to the player's buffer size. If one channel is dark while the rest play, that channel is down at the source for the moment — note its name, wait, and try it again later rather than rebuilding the whole playlist."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "getting the tv guide to fill in on a smart tv"
+   },
+   {
+    "type": "p",
+    "text": "The TV guide is what turns a long channel list into something you can actually browse, and on a smart TV it comes from a separate EPG link. Your WhatsApp message may include one next to the M3U link — if it does, paste it into the EPG box on the same upload page, beside the playlist, and the guide fills in over the next few minutes. The guide data arrives group by group, so the news channels may show programme names while the film channels still show blank rows. Give it time, and restart the app once if the guide is still empty after a while. The full walkthrough, including the EPG link format and the settings that keep the guide fresh, lives in our [IPTV Trends EPG setup](/blog/iptv-trends-epg-setup) guide."
+   },
+   {
+    "type": "p",
+    "text": "One habit saves trouble later: after the guide fills in, open a channel from each group and let it play for a few seconds. That confirms the group loaded properly and the guide rows match the channel they sit next to. A guide that shows the right names on the wrong channels usually means the playlist and the EPG link came from different lists — re-paste both links from the same WhatsApp message, restart, and the rows line up again."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "iptv trends plans and prices for a smart tv"
+   },
+   {
+    "type": "p",
+    "text": "A smart TV setup uses the same plans as every other screen. IPTV Trends Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months, and $99.99 for twelve months, with multi-device plans at $159.99 for two devices, $224.99 for three, and $269.99 for four on a twelve-month term. Basic costs $14.99 for one month, $24.99 for three, $39.99 for six, and $59.99 for twelve, with two devices at $109.99, three at $159.99, and four at $199.99. A single-device plan covers one TV. A household with a Samsung in the living room and a second TV in a bedroom needs a multi-device plan to watch both at once, and each TV still needs its own player setup and its own player activation."
+   },
+   {
+    "type": "p",
+    "text": "Before paying for a full plan, the 24-hour free trial is the honest test: it runs the same channels on the same TV, through the same player, so you see the picture quality and the guide before spending anything. Send the trial message on WhatsApp and the details arrive in the same chat. The player activation fee, where one applies, is still charged by the app's developer on top of the trial — a trial of the plan is free, while the player's own free period runs on its own clock."
+   },
+   {
+    "type": "trial",
+    "text": "Still deciding? Try IPTV Trends free for 24 hours before you pay anything. Send 'hello iptv-trends-tv.com, I want to start my 24-hour free trial.' on WhatsApp to +212 604 034 330 and your login details arrive in the same chat — then follow this guide to set up your Samsung or LG TV and see the full channel list for yourself."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Which app should I use for IPTV Trends on a Samsung TV?",
+    "a": "Smart IPTV and IBO Player are the two players most Samsung owners use. Both install from the Apps tile, both ask you to upload your M3U link on their website using the MAC address shown on the TV, and both charge a small one-time activation fee per TV after a short free period. IBO Player adds a Device Key for security, while Smart IPTV keeps it to the MAC address alone. TiviMate does not run on Samsung's Tizen system, so it is not an option here. If one player does not appear in the store for your model year, try the other."
+   },
+   {
+    "q": "Is there an extra fee to watch IPTV Trends on a smart TV?",
+    "a": "Yes, and it comes from the player, not from IPTV Trends. Smart IPTV and IBO Player both work free for a few days, then ask for a small one-time activation fee for each TV, shown on screen when the free period ends. The fee is charged once per TV and pays the app's developer. Your IPTV Trends plan — Premium from $19.99 a month, Basic from $14.99 — is separate, and paying the player does not extend your plan. IPTV Smarters installs free and charges nothing per TV."
+   },
+   {
+    "q": "Why are there no channels after I uploaded the playlist?",
+    "a": "Restart the app first — players read the playlist at launch, and an app left open never sees a new upload. Then check the MAC address on the upload page against the TV screen, letter by letter, and check the M3U link was pasted whole with no missing characters or stray spaces. If you switched the TV between Wi-Fi and a cable, the MAC address changed and the playlist has to be uploaded again under the new address."
+   },
+   {
+    "q": "Why did my MAC address change after I switched from Wi-Fi to Ethernet?",
+    "a": "A TV has a separate MAC address for each network connection — one for Wi-Fi and one for the Ethernet port. The playlist is tied to the address the TV showed when you uploaded it, so changing the connection breaks the match. Read the new address off the app's first screen, upload the playlist again under that address, and keep the TV on the same connection afterwards."
+   },
+   {
+    "q": "Can I use TiviMate on a Samsung or LG smart TV?",
+    "a": "No. TiviMate is built for Android TV, Google TV, and the Firestick, and it is not available on Samsung's Tizen or LG's webOS. On those TVs the choice is Smart IPTV, IBO Player, or IPTV Smarters from the TV's own store. If you want TiviMate, an Android TV set from Sony, Philips, or TCL — or a Firestick plugged into the Samsung or LG set — is the way to get it."
+   }
+  ]
+ },
+ {
+  "slug": "iptv-trends-apple-tv-setup",
+  "title": "IPTV Trends on Apple TV: Setup and Best Players",
+  "keyword": "iptv trends on apple tv",
+  "metaTitle": "IPTV Trends on Apple TV Setup",
+  "metaDescription": "Set up IPTV Trends on Apple TV 4K with IPTVX, iPlayTV, or Smarters Player Lite. Xtream Codes login, Match Content settings, and fixes for black screens.",
+  "date": "2026-12-03",
+  "image": "/blog-trends-tv-25.jpg",
+  "intent": "informational",
+  "source": "iptv-trends-tv.com",
+  "full": true,
+  "quick": "IPTV Trends on Apple TV works through a third-party player, because IPTV Trends has no app of its own. Install IPTVX, iPlayTV, Smarters Player Lite, or GSE Smart IPTV from the tvOS App Store, open the player, choose the Xtream Codes login, and type in the server address, username, and password that arrived on WhatsApp from +212 604 034 330 after signup. The channels, films, and series load after a short wait, and the same login works on an iPhone or iPad with the same apps. Turn on Match Frame Rate and Match Dynamic Range under Settings, then Video and Audio, and the picture stops juddering on films and sport. TiviMate does not run on Apple TV at all, and there is no sideloading or Downloader on tvOS, so the App Store players above are the whole route in.",
+  "blocks": [
+   {
+    "type": "h",
+    "level": 2,
+    "text": "iptv trends on apple tv: what works and what does not"
+   },
+   {
+    "type": "p",
+    "text": "Apple TV is a tidy box for IPTV Trends, and it is also a box with firm limits. The good news first: the picture is sharp, the remote is simple, and the apps that carry the service are stable once they are set up. The limit is that Apple runs a closed shop. Every app on the box comes from the tvOS App Store, and nothing gets sideloaded from a web link or a USB stick. IPTV Trends has no app of its own, so the setup runs through a player that already lives in the store. That is the whole job, and it takes about ten minutes once the login details are in hand."
+   },
+   {
+    "type": "p",
+    "text": "Four players do the heavy lifting on tvOS: IPTVX, iPlayTV, Smarters Player Lite, and GSE Smart IPTV. Each one speaks Xtream Codes, which is the login format IPTV Trends uses, and each one has its own way of laying out channels, the programme guide, and the film and series shelves. Picking between them comes down to taste and to how much fiddling you enjoy. IPTVX looks the most like a modern streaming app. iPlayTV is plain and fast. Smarters Player Lite will feel familiar to anyone who has used IPTV Smarters on a phone. GSE Smart IPTV has been around for years and suits viewers who want a long list of settings to tune."
+   },
+   {
+    "type": "p",
+    "text": "Two names do not belong in this setup at all. TiviMate is Android-only, and no version of it exists for tvOS, so any page that promises TiviMate on Apple TV is selling a dead end. Downloader, the app Firestick owners use to fetch files from the web, has no tvOS version either, and Apple TV has no way to install apps from outside its store. If a setup video shows either name on an Apple TV screen, the video is showing something else, or it is showing an Android box dressed up as Apple hardware."
+   },
+   {
+    "type": "p",
+    "text": "The box itself matters less than people think. Apple TV 4K and Apple TV HD both run the same players, and both show the same channels. The 4K box earns its keep on a 4K television, where it can pass through HDR and higher frame rates, while the HD box is fine on an older set. What matters far more is the network in the room and the two Match Content settings, both covered below. A strong connection and the right video settings do more for the picture than the newest box ever will."
+   },
+   {
+    "type": "p",
+    "text": "Before touching the remote, get the login details ready. IPTV Trends runs on Xtream Codes, which means three fields: a server address, a username, and a password. They arrive together in one WhatsApp message from +212 604 034 330 after signup. Save that message and keep it where you can reach it from the sofa, because the Apple TV remote is a poor keyboard and you will want the details on a phone screen beside you. Readers who have not set up the login before can read our IPTV Trends login guide first, which explains each of the three fields and what each one does."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "picking a player for apple tv"
+   },
+   {
+    "type": "p",
+    "text": "Start in the App Store on the Apple TV home screen and search for the player by name. Check the developer name on the listing before installing, because lookalike apps with near-identical icons crowd the store. Smarters Player Lite is published by WHMCS SMARTERS, and that name on the listing is the check that you have the right app. IPTVX and iPlayTV have their own listings with clear names, and GSE Smart IPTV is published under its long-standing GSE name. A wrong tap costs little, but a lookalike app can waste an evening and, in the worst cases, ask for details it has no business holding."
+   },
+   {
+    "type": "p",
+    "text": "IPhone owners get a small head start here. The same players exist on iOS, so you can try one on the phone first and see whether you like the layout before putting it on the television. The apps are separate purchases on each platform where a purchase applies, and settings do not always carry across, so treat the phone test as a taste, not as the setup itself. The real setup still happens on the television, with the remote in hand."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "iptvx: the closest thing to a modern streaming app"
+   },
+   {
+    "type": "p",
+    "text": "IPTVX is the player most Apple TV owners end up keeping. Its home screen shows live channels, films, and series in rows that feel like the apps people already know, and the programme guide fills in cleanly once the playlist has loaded. It handles Xtream Codes without fuss: add a playlist, pick Xtream, paste the three fields, and the app sorts the rest. The free tier covers the basics, and the paid FULL tier adds features such as multi-view and deeper guide options. The price of that tier is set in the App Store listing and can change, so check the listing itself rather than trusting a price quoted in an old video."
+   },
+   {
+    "type": "p",
+    "text": "Where IPTVX earns its place is in daily use. Channel switching is quick, the guide scrolls without stutter, and the player remembers where you left a film. It also keeps the remote gestures simple: a swipe moves through the guide, a click opens a channel, and the Menu button steps back. Viewers who watch a lot of live sport will notice the difference most, because the guide and the channel list stay responsive even while a match is playing in the background."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "iplaytv: plain, fast, and a one-time purchase"
+   },
+   {
+    "type": "p",
+    "text": "iPlayTV takes the opposite approach. It is a plain player with no interest in looking like a streaming service, and that is its appeal. The interface is a list of groups on the left and channels on the right, with the guide tucked behind a button. It loads fast, it rarely crashes, and it does what it says on the tin. iPlayTV is a one-time purchase rather than a subscription, which suits viewers who dislike paying every month for a player on top of a service. Check the App Store listing for the current price before buying, since it can change."
+   },
+   {
+    "type": "p",
+    "text": "The trade-off is polish. iPlayTV will not win a beauty contest, and its film and series shelves are basic next to IPTVX. But for a viewer who opens the same five channels every night and wants them there in two clicks, the plain layout is a feature. It is also the player to pick for an older Apple TV HD, where its light interface keeps everything moving at a decent pace."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "smarters player lite: familiar ground for phone users"
+   },
+   {
+    "type": "p",
+    "text": "Smarters Player Lite is the tvOS version of the IPTV Smarters family, and anyone who has used Smarters on an Android phone or a Firestick will recognise the layout at once: live TV, films, series, and catch-up in separate sections, with a multi-screen option for watching more than one channel. The developer name to check on the App Store listing is WHMCS SMARTERS. Login follows the same Xtream Codes pattern as the other players, and the app handles the programme guide well once it has had a few minutes to fill in."
+   },
+   {
+    "type": "p",
+    "text": "One habit from the phone version is worth keeping on the television: give the guide time. Smarters Player Lite pulls channel names first and guide data second, so a fresh install can look bare for a few minutes. Let it finish before judging it. If a group still shows no guide data after a while, remove the playlist and add it again rather than tapping around the settings; a clean re-add fixes more guide problems than any toggle inside the app."
+   },
+   {
+    "type": "h",
+    "level": 3,
+    "text": "gse smart iptv: the veteran with every setting exposed"
+   },
+   {
+    "type": "p",
+    "text": "GSE Smart IPTV has been on Apple devices for years, and it shows in the settings menu, which covers almost everything a viewer could want to change: buffer sizes, hardware decoding, guide sources, and parental controls. That depth is a gift for tinkerers and a maze for everyone else. If you like to tune, GSE rewards the effort. If you want to watch television and forget the app exists, one of the other three is a better fit."
+   },
+   {
+    "type": "p",
+    "text": "GSE also supports both Xtream Codes and M3U playlists, so it is the player to pick if you ever want to load a plain M3U link alongside the Xtream login. Most IPTV Trends viewers will never need the M3U route, because Xtream carries the groups, logos, and guide in one step, while M3U often needs the guide link added by hand. Still, having the option costs nothing, and GSE keeps it one tap away."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Player",
+      "Best for",
+      "Login type",
+      "Cost model"
+     ],
+     [
+      "IPTVX",
+      "Modern layout, sport and guide use",
+      "Xtream Codes",
+      "Free tier, paid FULL tier in the App Store listing"
+     ],
+     [
+      "iPlayTV",
+      "Speed and simplicity",
+      "Xtream Codes",
+      "One-time purchase, price in the App Store listing"
+     ],
+     [
+      "Smarters Player Lite",
+      "Viewers coming from IPTV Smarters on phone",
+      "Xtream Codes",
+      "Free with optional paid features"
+     ],
+     [
+      "GSE Smart IPTV",
+      "Tinkerers who want every setting",
+      "Xtream Codes or M3U",
+      "Free with optional paid features"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "getting your login details ready"
+   },
+   {
+    "type": "p",
+    "text": "The three Xtream Codes fields are the whole login, and they must be entered exactly as sent. The server address starts with http:// or https:// and usually ends with a port number, a colon followed by four or five digits, such as :8080. The username is a short string of letters and numbers that names your line on the server. The password is a second string that proves the line is yours. All three arrive together in one WhatsApp message after signup, and a single wrong character breaks the login."
+   },
+   {
+    "type": "p",
+    "text": "Copying beats typing on Apple TV by a wide margin. The Siri Remote is fine for picking a film, but typing a long server address with it is slow and error-prone, and the on-screen keyboard makes it easy to land on the wrong letter. The trick below, using an iPhone as the keyboard, turns a ten-minute typing chore into a thirty-second job. If no iPhone is nearby, patience and a careful eye on each character will do the job; just check the port number twice, because a missing port is the most common cause of a login that refuses to connect."
+   },
+   {
+    "type": "p",
+    "text": "Keep the details private. Anyone with the three fields can watch on your line, and a shared login is the fastest way to get locked out when two streams fight over one slot. Do not post screenshots of the WhatsApp message in groups or forums, and do not send the details to anyone who claims to be support in a different chat. Real help comes through the same WhatsApp number that sent your login, +212 604 034 330."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "setting up iptv trends on apple tv with xtream codes"
+   },
+   {
+    "type": "p",
+    "text": "The steps below follow IPTVX, and the other three players follow the same shape with different menu names. Open the player on the Apple TV, look for Add Playlist, Add User, or a plus button on the home screen, and pick Xtream Codes or Login with Xtream Codes API when the app asks for a login type. Some players call the server address a portal or a host; it is the same field under a different label. Type or paste the three values, give the playlist a name you will recognise, and confirm. The app connects, reads the channel groups, and pulls the programme guide in the background."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Open the player and choose Add Playlist, Add User, or the plus button",
+     "Pick Xtream Codes or Login with Xtream Codes API as the login type",
+     "Paste the server address in full, with http:// or https:// and the port number",
+     "Add the username exactly as sent, capitals kept as capitals",
+     "Add the password exactly as sent - it is case sensitive",
+     "Name the playlist IPTV Trends and confirm, then wait for the channels and guide to load"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Give the guide a few minutes to fill in before judging the picture. Channel names and logos appear first, and programme data follows group by group. If a group shows no guide data after a while, open the player settings, find the playlist, and run a refresh or update - that forces a fresh pull from the server. If the login itself fails, the cause is nearly always a mistyped field, and the fix is to delete the playlist and add it again with the values pasted rather than typed. Our full walkthrough of the three fields lives in the [IPTV Trends login guide](/blog/iptv-trends-login-guide), and the same login works on Android TV too, covered in our [IPTV Trends Android TV setup](/blog/iptv-trends-android-tv-setup) for households with both kinds of television."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "the iphone keyboard trick that saves your evening"
+   },
+   {
+    "type": "p",
+    "text": "This is the single best tip in this whole setup, and it is built into Apple TV already. When a text field is open on the television and an iPhone signed into the same Apple ID sits nearby, a notification appears on the phone offering to type for the TV. Tap it, and the phone keyboard takes over: you can type the server address, username, and password on a real keyboard, or paste them straight from the WhatsApp message, and the text lands in the field on the television."
+   },
+   {
+    "type": "p",
+    "text": "For this to work, the iPhone and the Apple TV need the same Apple ID, Bluetooth on, and both on the same Wi-Fi network. If the notification does not appear, open Control Centre on the iPhone, tap the Remote button, and pick the Apple TV; the keyboard option appears from there too. The Apple TV Remote app on the phone also offers the same keyboard, and it is worth keeping on the home screen for any night when the Siri Remote goes missing down the side of the sofa."
+   },
+   {
+    "type": "p",
+    "text": "Paste, do not type, wherever the player allows it. The password in particular can mix capitals, lower-case letters, and numbers in ways that are hard to read on a television screen, and one wrong character means starting over. Copy the server address from WhatsApp, paste it into the field, then do the same for the username and the password. Check each field once before confirming, and look for a stray space at the end of any box - the phone keyboard adds one after a paste more often than people expect, and a trailing space breaks the login as surely as a wrong letter."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "match content: the two settings that fix judder and washed-out colour"
+   },
+   {
+    "type": "p",
+    "text": "Open Settings on the Apple TV, then Video and Audio, then Match Content. Two switches sit there: Match Frame Rate and Match Dynamic Range. Turn both on. They are the most important settings on this page for IPTV Trends, and they change the picture more than any slider inside a player app."
+   },
+   {
+    "type": "p",
+    "text": "Match Frame Rate makes the box switch its output to the frame rate of what you are watching. A film shot at 24 frames per second plays at 24, and a football match at 50 plays at 50. Without it, the box forces everything through one rate, and the picture stutters in a regular rhythm that is easy to mistake for a slow connection. Viewers often chase this judder with faster broadband or a new router, when the fix was two taps in the settings all along. The screen goes black for a second or two when the rate changes - that pause is normal, and it is the television switching modes."
+   },
+   {
+    "type": "p",
+    "text": "Match Dynamic Range does the same job for brightness and colour. It lets the box switch between standard dynamic range and HDR based on what the channel or film actually carries, instead of forcing HDR onto everything. Forced HDR is why some channels look washed out or oddly bright on Apple TV, with skin tones gone pale and dark scenes gone grey. With the switch on, a standard channel plays in standard range and looks as it should, while a film in HDR gets the full treatment. On a television that does not support HDR, the setting changes nothing, and the box simply carries on as before."
+   },
+   {
+    "type": "p",
+    "text": "One more setting on the same page deserves a look: the video format itself. Apple TV usually picks the best format the television reports, and it is right most of the time. If the picture looks wrong after turning Match Content on, open Format under Video and Audio and check what it shows. A 4K television should show a 4K format, and an older set should show 1080p. Changing the format by hand is rarely needed, but it is the place to look when the box and the television disagree about what the screen can do."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "ethernet on the 128 gb apple tv 4k"
+   },
+   {
+    "type": "p",
+    "text": "The 128 GB Apple TV 4K has an Ethernet port on the back. The 64 GB model does not, and the Apple TV HD does not either, so this section only applies to the larger 4K box. If the television sits near the router, a cable is the most reliable connection an IPTV Trends viewer can have. Wi-Fi is fine for most rooms, but a cable removes the two things Wi-Fi cannot promise: steady speed when the microwave runs, and a signal that stays strong through thick walls."
+   },
+   {
+    "type": "p",
+    "text": "Plug the cable in and the box switches over on its own - there is no setting to change and no network to pick. Open Settings, then Network, and the box shows Ethernet as the active connection. Run a channel that stuttered on Wi-Fi and compare. In most homes the difference shows up on live sport first, where a wired connection holds a steady picture through fast movement while Wi-Fi can dip at the worst moment. If the router sits in another room, a long cable tucked along a skirting board costs little and is worth the effort for a main television."
+   },
+   {
+    "type": "p",
+    "text": "Wi-Fi is not a bad second choice, and most viewers will never need the cable. A 5 GHz network close to the box handles IPTV Trends without trouble, and the Apple TV's Wi-Fi is strong enough for a normal living room. The cable earns its keep in houses with thick walls, in flats where dozens of networks crowd the airwaves, and on evenings when every device in the house is streaming at once. It is a cheap fix for a problem that looks, from the sofa, exactly like a service fault."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "using the same login on iphone and ipad"
+   },
+   {
+    "type": "p",
+    "text": "The same three Xtream Codes fields work on an iPhone or iPad, in the same players or their iOS versions. Install IPTVX, iPlayTV, Smarters Player Lite, or GSE Smart IPTV from the App Store on the phone, pick the Xtream Codes login, and paste the same server address, username, and password. The channels and guide load the same way, and the phone becomes a second screen for the kitchen, the train, or a bedroom without a television."
+   },
+   {
+    "type": "p",
+    "text": "Two practical points matter here. First, a one-device plan allows one active stream, so watching on the phone while the television is on will get one of the two refused. Multi-device plans cover the household properly: Premium two-device is $159.99 for twelve months, three-device $224.99, and four-device $269.99, while Basic multi-device plans are $109.99, $159.99, and $199.99 for the same lengths. Readers weighing a second screen can read our [IPTV Trends multi-device guide](/blog/iptv-trends-multi-device), which sets out how the plans share across screens. Second, iCloud sync between the phone and the television is limited: some players sync favourites or settings through iCloud, but the playlist itself usually needs adding once on each device. Add it on the television, add it on the phone, and both stay working from then on."
+   },
+   {
+    "type": "p",
+    "text": "The iPhone also makes a handy remote and a handy keyboard, as covered above, so it earns its place in this setup twice over. Keep the WhatsApp message with the login details on the phone, and the television setup never needs a laptop or a printed note. One warning: do not sign in on a phone that is not yours and leave the login in the player. Anyone who opens that player afterwards can watch on your line, and the only fix is to change the details through WhatsApp."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "what to do when a channel shows black"
+   },
+   {
+    "type": "p",
+    "text": "A black screen with sound is the most common fault on Apple TV, and it usually has nothing to do with the service. The first check is the Match Content setting above: with Match Dynamic Range off, some channels can go black for a few seconds while the television works out what signal it is getting. Turn the setting on, close the player fully, and open the channel again. If the picture returns, the setting was the fault."
+   },
+   {
+    "type": "p",
+    "text": "If the screen stays black, force-close the player. On the Apple TV, double-press the TV button on the remote to open the app switcher, swipe up on the player, and open it again. That clears a stuck decoder without touching the playlist. A channel that stays black in one player but plays in another points at the player, not the service - try GSE Smart IPTV or iPlayTV for that channel and see whether the picture appears. A channel that is black in every player, on every device, is worth a message to WhatsApp, because then the fault sits further up the line."
+   },
+   {
+    "type": "p",
+    "text": "Sound with no picture can also come from the HDMI cable or the television input. Swap the cable for a spare if one is handy, and try a different HDMI port on the television. An old cable that worked fine on a 1080p set can struggle once the box starts sending 4K HDR, and the symptom is exactly this: sound, no picture, and a remote that seems to do nothing. Check the cable before assuming the service is at fault."
+   },
+   {
+    "type": "p",
+    "text": "One more cause is worth knowing: a channel that has just changed its feed can show black until the player refreshes its data. Pull the playlist refresh in the player settings, wait a minute, and open the channel again. If it plays, the guide data was simply out of date. This happens more often around big tournaments, when broadcasters shuffle feeds between channels, and it is the kind of fault that fixes itself if given a few minutes."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "what iptv trends costs on apple tv"
+   },
+   {
+    "type": "p",
+    "text": "The service costs the same on Apple TV as it does everywhere else, because the price is for the login, not the box. Premium runs $19.99 for one month, $49.99 for three months, $79.99 for six months, and $99.99 for twelve months. Basic runs $14.99 for one month, $24.99 for three months, $39.99 for six months, and $59.99 for twelve months. The twelve-month plans are the ones most Apple TV households pick, because the box tends to live in the main room and get used every day."
+   },
+   {
+    "type": "p",
+    "text": "Multi-device plans matter more on Apple TV than on a Firestick, because the households that buy Apple TV usually have iPhones and iPads too. Premium two-device is $159.99 for twelve months, three-device $224.99, and four-device $269.99. Basic multi-device plans are $109.99, $159.99, and $199.99 for two, three, and four devices over twelve months. Count the screens that will watch at the same time before choosing: a television and a phone watching together need two slots, and a second television needs a third."
+   },
+   {
+    "type": "p",
+    "text": "The players themselves are separate from the service price. iPlayTV is a one-time purchase, IPTVX has a paid FULL tier, and Smarters Player Lite and GSE Smart IPTV are free with optional paid features. Check the App Store listing for the current price of any paid tier before buying, since prices in the store can change. The service price above is what goes to IPTV Trends; the player price, where one applies, goes to the player developer through Apple."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "tivimate and downloader do not run on apple tv"
+   },
+   {
+    "type": "p",
+    "text": "This point deserves its own section because it is the question that fills search results with wrong answers. TiviMate is Android-only. It runs on Firesticks, Android TV boxes, and Android phones, and it has never had a tvOS version. No setting, no workaround, and no third-party store puts it on an Apple TV, because Apple TV has no third-party store. The players listed at the top of this article are the ones that do the job on this box, and IPTVX is the closest match in feel for a viewer who liked TiviMate elsewhere."
+   },
+   {
+    "type": "p",
+    "text": "Downloader is in the same boat. Firestick owners use it to fetch apps from web links, and that whole route does not exist on tvOS. Apple TV installs apps from the App Store and nowhere else, which is also why checking the developer name on each listing matters: the store is the only door in, so the lookalike apps cluster there. If a tutorial shows Downloader running on an Apple TV home screen, the device in the video is not an Apple TV, whatever the title says."
+   },
+   {
+    "type": "p",
+    "text": "The closed system is a fair trade for most viewers. It means the apps on the box are reviewed, the players update themselves, and nothing on the television can install itself in the background. The cost is choice: the player shelf on tvOS is shorter than on Android, and a favourite Android player may simply not be there. Pick from the four players above, set the two Match Content switches, and the box does the rest without any sideloading at all."
+   },
+   {
+    "type": "trial",
+    "text": "Still deciding? Try IPTV Trends free for 24 hours before you pay anything. Send 'hello iptv-trends-tv.com, I want to start my 24-hour free trial.' on WhatsApp to +212 604 034 330 and your login details arrive in the same chat - then follow this guide to sign in on your Apple TV and see the channels for yourself."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does TiviMate work on Apple TV?",
+    "a": "No. TiviMate is Android-only and has no tvOS version, so it cannot be installed on any Apple TV. The players that do the job on Apple TV are IPTVX, iPlayTV, Smarters Player Lite, and GSE Smart IPTV, all from the tvOS App Store. IPTVX is the closest match in feel for viewers who liked TiviMate on a Firestick or Android box, with a modern layout, a full programme guide, and quick channel switching."
+   },
+   {
+    "q": "Which player is best for IPTV Trends on Apple TV?",
+    "a": "IPTVX suits most viewers, with a modern layout, a clean programme guide, and a paid FULL tier for extra features. iPlayTV is the pick for speed and simplicity, and it is a one-time purchase rather than a subscription. Smarters Player Lite suits anyone who already uses IPTV Smarters on a phone, and GSE Smart IPTV suits viewers who like to tune every setting. All four take the same Xtream Codes login, so trying a second player costs nothing but a few minutes."
+   },
+   {
+    "q": "Why is a channel black on my Apple TV when the sound works?",
+    "a": "The usual cause is the Match Content setting. Open Settings, then Video and Audio, then Match Content, and turn on Match Frame Rate and Match Dynamic Range. Then force-close the player from the app switcher and open the channel again. If the picture is still missing, try the same channel in a different player, check the HDMI cable and port, and refresh the playlist in the player settings. A channel that stays black in every player on every device is worth a message to WhatsApp."
+   },
+   {
+    "q": "Can I use the same IPTV Trends login on my iPhone and my Apple TV?",
+    "a": "Yes. The same server address, username, and password work in the same players on iOS. Install the player on the iPhone, pick the Xtream Codes login, and paste the three fields from the WhatsApp message. Remember that a one-device plan allows one active stream, so the phone and the television cannot watch at the same time on that plan. Multi-device plans cover two, three, or four screens: Premium is $159.99, $224.99, and $269.99 for twelve months, and Basic is $109.99, $159.99, and $199.99."
+   },
+   {
+    "q": "Do I need an Ethernet cable for IPTV Trends on Apple TV?",
+    "a": "No, it is not required. Wi-Fi handles IPTV Trends well in most rooms, and a 5 GHz network close to the box is fine for live sport as well as films. Ethernet is worth it on the 128 GB Apple TV 4K, which has the port, when the television sits near the router or the Wi-Fi signal has to cross thick walls. Plug the cable in and the box switches to it on its own. If a channel stutters on Wi-Fi and steadies on a cable, the network was the fault, not the service."
+   }
+  ]
+ },
+ {
+  "blocks": [
+   {
+    "level": 2,
+    "text": "iptv trends on roku: the honest answer first",
+    "type": "h"
+   },
+   {
+    "text": "Roku runs its own closed operating system, Roku OS, and the only apps a Roku can run are the ones listed in the Roku Channel Store. IPTV Trends has no channel in that store. Neither does TiviMate, IPTV Smarters Pro, or any of the other players people normally use to watch an IPTV service. That is the whole story in one paragraph: there is no install button for IPTV Trends on a Roku, no hidden channel code that adds one, and no settings menu that opens the door to one. Anyone who tells you otherwise is selling you something that does not exist.",
+    "type": "p"
+   },
+   {
+    "text": "That does not mean a Roku is useless for IPTV Trends. It means the setup looks different from a Firestick or an Android TV box, where you install a player and type in your login. On a Roku you pick one of three routes. You mirror the picture from a phone that runs the player app. You feed an M3U playlist to the Roku Media Player through your home network. Or you plug a Firestick or Android TV stick into one of the TV's HDMI ports and let the stick do the work while the Roku TV acts as a screen. Each route has a real cost in convenience, and the right pick depends on how often you watch and how much fiddling you are willing to put up with.",
+    "type": "p"
+   },
+   {
+    "text": "Before anything else, get the login details sorted. IPTV Trends uses the Xtream Codes format: a server address, a username, and a password, sent to you on WhatsApp at +212 604 034 330 after signup. Those three fields are what the player app on your phone or your stick needs. The Roku itself never sees them. Keep the WhatsApp message saved, because every route below starts with the same three details typed into a player somewhere else.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "why there is no iptv trends app on roku",
+    "type": "h"
+   },
+   {
+    "text": "Roku's store works on a simple rule: every channel has to pass Roku's review and live in the Channel Store. Roku checks what an app does, how it behaves, and whether it fits the store's rules, and apps that load outside playlists from a server address do not fit. That is why the Channel Store is full of Netflix, Disney+, and the big broadcasters, and has no IPTV player at all. The gap is not an accident and it is not a matter of IPTV Trends failing to submit an app. The store is built to keep this kind of app out.",
+    "type": "p"
+   },
+   {
+    "text": "Compare that with a Firestick or an Android TV box. Amazon's Fire OS and Google's Android TV both let you install apps from outside their stores, so TiviMate and IPTV Smarters Pro run there without a fight. Roku OS has no equivalent. There is a developer mode on Roku, but it exists so developers can test channels they are building, and it does not give you a way to install a finished IPTV player. IPTV Trends has not published a Roku channel, so there is nothing to sideload even if you turned developer mode on. The honest way to read the situation is that Roku and IPTV services were never designed to meet in the middle.",
+    "type": "p"
+   },
+   {
+    "text": "That closed design is also the reason Roku feels so steady for the apps it does have. Nothing runs in the background that Roku did not approve, updates arrive on Roku's schedule, and the remote has four buttons that jump straight to the big services. The trade-off is choice. If you want a service that lives outside the store, you have to work around the edges of the system, and the workarounds below are exactly that: ways to get the picture on the screen without a native app.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "what does not work on roku",
+    "type": "h"
+   },
+   {
+    "text": "Start with the dead ends, because they eat the most time. TiviMate cannot be installed on a Roku. It is not in the Channel Store, Roku cannot run Android APK files, and there is no settings toggle that changes that. The same goes for IPTV Smarters Pro, XCIPTV, and every other IPTV player you have seen recommended for Firestick. If a video or a forum post claims to show TiviMate running on a Roku, look closely: the screen is almost always a Firestick plugged into a Roku TV, or a phone mirrored to the Roku. The player is running somewhere else, and the Roku is only showing the result.",
+    "type": "p"
+   },
+   {
+    "text": "The Downloader app is another dead end. On a Firestick, Downloader is the usual way to fetch APK files from the web. Roku has no Downloader app and no way to fetch an APK in the first place, so the whole install-by-download path does not exist here. USB sticks do not help either. Plugging a USB drive into a Roku TV lets the Roku Media Player show photos, music, and video files stored on the drive, but it cannot install an app from that drive. Roku OS simply has no install-from-USB step.",
+    "type": "p"
+   },
+   {
+    "text": "The last dead end is the idea of jailbreaking a Roku the way people jailbreak a Firestick. There is no widely used jailbreak for Roku OS, no menu that turns a Roku into an open Android box, and no community build that adds an app store. Roku TVs are built around the store, and that wall holds. The time spent hunting for a jailbreak is better spent on one of the three working routes below, all of which use features Roku actually ships.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "TiviMate, IPTV Smarters Pro, and XCIPTV: not in the Roku Channel Store, and Roku cannot run Android APK files",
+     "Downloader: no Roku version exists, and there is no APK to download on Roku OS",
+     "USB app installs: a USB drive works for media files in Roku Media Player, not for installing apps",
+     "Jailbreaking: no widely used method turns a Roku into an open Android-style box",
+     "Private channel codes: Roku retired the old non-certified channel system, and IPTV Trends has no Roku channel to add"
+    ],
+    "type": "list"
+   },
+   {
+    "level": 2,
+    "text": "option one: screen mirroring and airplay from your phone",
+    "type": "h"
+   },
+   {
+    "text": "Screen mirroring is the fastest way to watch IPTV Trends on a Roku, because it uses hardware you already own. The player app runs on your phone, the phone sends its screen to the Roku over your home Wi-Fi, and the TV shows whatever the phone shows. There is nothing to install on the Roku itself. If your phone already plays IPTV Trends without trouble, mirroring puts that same picture on the big screen in about a minute.",
+    "type": "p"
+   },
+   {
+    "text": "The catch is that the phone stays in charge the whole time. A call, a notification banner, or a low-battery warning all show up on the TV. The phone screen has to stay on, the app has to stay in the foreground, and the phone battery drains while it streams and mirrors at once. The picture quality also depends on your Wi-Fi twice over: the phone pulls the stream from the internet, then pushes the mirrored picture to the Roku over the same network. On a strong 5 GHz connection that works well. On a crowded 2.4 GHz network with thick walls between the phone, the router, and the Roku, it stutters. Mirroring is a good answer for an evening of football or a film night. It is a poor answer for a household that wants the TV on all day.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "airplay from an iphone or ipad",
+    "type": "h"
+   },
+   {
+    "text": "AirPlay is Apple's version of the same idea, and on a Roku it is the tidier of the two. Most Roku models running Roku OS 9.4 or later support AirPlay 2. First check that it is switched on: go to Settings, then Apple AirPlay and HomeKit, and make sure AirPlay is set to On. Put the iPhone and the Roku on the same Wi-Fi network, then open the IPTV player app on the phone and start a channel. Swipe down from the top-right corner to open Control Center, tap Screen Mirroring, and pick your Roku from the list. The Roku may show a four-digit code on the TV; type it on the phone and the picture appears.",
+    "type": "p"
+   },
+   {
+    "text": "AirPlay has one small advantage over plain mirroring: some apps can hand the video stream to the Roku directly instead of copying the whole phone screen, which keeps notifications off the TV and frees the phone for other things. IPTV player apps vary here, and many simply mirror the full screen, so test it with your own app before you promise the household a clean picture. Either way, keep the phone charged or plugged in. An hour of mirrored video is one of the fastest ways to drain an iPhone battery.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "screen mirroring from an android phone",
+    "type": "h"
+   },
+   {
+    "text": "Android phones mirror to a Roku through Miracast, which Roku calls screen mirroring. On the Roku, go to Settings, then System, then Screen mirroring, and set the mode to Prompt or Always allow. Prompt is the better choice: it asks you on the TV each time a device tries to connect, so a neighbour's phone cannot take over your screen by accident. On the phone, open the player app, start a channel, then pull down the quick settings panel and tap Smart View, Cast, or Screen Cast, depending on the brand. Samsung calls it Smart View, Pixel phones call it Cast, and other brands use similar names. Pick the Roku from the list and accept the prompt on the TV.",
+    "type": "p"
+   },
+   {
+    "text": "Two details make or break Android mirroring. The first is the Wi-Fi band: if your router broadcasts separate network names for 2.4 GHz and 5 GHz, join the 5 GHz one on both the phone and the Roku, because it carries more data with less interference from neighbours. The second is the phone itself. Some budget Android phones throttle the screen while mirroring, which shows up as a soft or jerky picture on the TV even when the stream itself is fine. If the picture looks rough, try a different phone before blaming the service. The login steps for the player app are the same ones in our [IPTV Trends login guide](/blog/iptv-trends-login-guide), which covers the Xtream Codes fields and the two players most people use.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "option two: the roku media player and the m3u route",
+    "type": "h"
+   },
+   {
+    "text": "The Roku Media Player is a free channel in the Roku Channel Store, and it is the only route that plays IPTV Trends without a second device in your hand. It works by reading a playlist from your home network. In practice that means a computer or a network drive on the same Wi-Fi runs a small media server, and the Roku Media Player opens the M3U playlist that server shares. The M3U link is the same single-address playlist your IPTV Trends login can produce, and it points at the channel list.",
+    "type": "p"
+   },
+   {
+    "text": "Say plainly what this route gives you and what it takes away. You get the channels on the TV with no phone in the loop, which is the part people like. You lose the programme guide, the channel groups, the search bar, the catch-up rows, and the tidy menus a real player app gives you. Roku Media Player treats the playlist as a flat list of files, so finding one channel among hundreds means scrolling. There is no Xtream Codes login in this route, so none of the guide data or logos that come with an Xtream login show up at all. Setup also needs a machine that stays on while you watch, which is a lot of moving parts for a result that feels basic.",
+    "type": "p"
+   },
+   {
+    "text": "For most households this route is not worth the effort. It makes sense in one narrow case: you already run a home media server, you enjoy tinkering, and you only want a few channels on the Roku now and then. Everyone else will be happier with mirroring for the odd evening or a stick for daily viewing. If you still want to try it, set the server up on a wired computer first, confirm the playlist opens in a desktop player such as VLC, and only then point the Roku Media Player at it. Debugging a playlist on the TV screen is slow work, and a playlist that already plays on the computer removes half the guesswork.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "option three: a firestick or android tv stick in the hdmi port",
+    "type": "h"
+   },
+   {
+    "text": "This is the route most Roku TV owners end up choosing, and it is the only one that feels like a normal TV service. A Roku TV is a television with Roku built in, and like any television it has HDMI ports on the back. Plug a Firestick or an Android TV stick into one of those ports, give the stick power from its own adapter, and switch the TV to that HDMI input. From that moment the stick runs the show: it has its own app store, it installs TiviMate or IPTV Smarters Pro, and it logs in with the same three Xtream Codes details. The Roku side of the TV sits idle while the stick plays.",
+    "type": "p"
+   },
+   {
+    "text": "Setup takes about ten minutes. Plug the stick into an HDMI port, plug its power adapter into the wall, and use the TV remote to switch to that input. The stick walks through its own first-time setup: Wi-Fi, account sign-in, and a quick update. Then install a player app, open it, choose the Xtream Codes login, and paste the server address, username, and password from the WhatsApp message. Our [IPTV Trends Firestick setup guide](/blog/iptv-trends-firestick-setup) covers that install step by step, from the player download to the first channel loading. Once it is done, the only daily step is pressing the input button and picking the stick's HDMI port.",
+    "type": "p"
+   },
+   {
+    "text": "Two small frictions come with the stick. The first is remotes: the TV remote changes inputs and volume, the stick remote drives the player, and most households end up keeping both on the coffee table. HDMI-CEC helps here, because on many Roku TVs it lets the stick remote switch the TV on and control the volume, so check Settings, then System, then Control other devices, and turn on 1-touch play. The second is a spare HDMI port. A Roku TV with a console or a soundbar already plugged in may need a short HDMI switch, which is cheap and sits behind the TV out of sight.",
+    "type": "p"
+   },
+   {
+    "text": "The stick route also keeps your options open. If you later move the stick to a bedroom TV, the login travels with it. If you buy a second stick for another room, the same login details work there too, as long as your plan covers the extra screen. That is the practical side of a stick: it turns the IPTV Trends setup into something you carry from TV to TV instead of something tied to one Roku.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "roku models and what you can expect",
+    "type": "h"
+   },
+   {
+    "text": "Not every Roku behaves the same way, and the model on the shelf matters more for mirroring than for anything else. AirPlay needs Roku OS 9.4 or later, so older models that stopped getting updates may not show the AirPlay menu at all. Screen mirroring works on a wider range of models, because it has been part of Roku OS for years. The table below is a rough guide. The sure way to check your own device is Settings, then System, then About, which shows the model number and the software version on one screen.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Roku model",
+      "AirPlay",
+      "Screen mirroring",
+      "Best route"
+     ],
+     [
+      "Roku Express",
+      "On most units running OS 9.4 or later",
+      "Yes",
+      "Mirroring for casual viewing"
+     ],
+     [
+      "Roku Express 4K+",
+      "Yes",
+      "Yes",
+      "AirPlay or mirroring"
+     ],
+     [
+      "Roku Streaming Stick 4K",
+      "Yes",
+      "Yes",
+      "AirPlay or mirroring"
+     ],
+     [
+      "Roku Ultra",
+      "Yes",
+      "Yes",
+      "Mirroring, plus Ethernet for a steady link"
+     ],
+     [
+      "Roku TV (TCL, Hisense, and similar)",
+      "Yes on recent models",
+      "Yes",
+      "A stick in the HDMI port for daily use"
+     ],
+     [
+      "Older Roku (before 2017)",
+      "Often no",
+      "Yes on many models",
+      "Mirroring only, or a stick"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "text": "The Roku Ultra deserves a word of its own, because it is the one Roku with an Ethernet port. A wired connection removes Wi-Fi from the list of suspects entirely, and for a household that mirrors a lot, that steady link is the single biggest upgrade after the 5 GHz band. The Streaming Stick 4K has no Ethernet port, and neither does the Express, so those two live or die by the Wi-Fi signal at the TV. If the router sits two rooms away and the picture keeps breaking up, a cheap Wi-Fi extender or a move of the router closer to the TV will do more than any setting on the Roku.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "roku settings that actually matter for streaming",
+    "type": "h"
+   },
+   {
+    "text": "Roku's settings menus are short, and only a handful of them touch streaming quality. The first is the Wi-Fi band. Go to Settings, then Network, then Set up connection, then Wireless, and pick your network. If the router shows two names, one ending in 5G, choose that one for the Roku and for the phone you mirror from. The 5 GHz band carries more data and picks up less interference from neighbours, at the cost of shorter range. If the TV is far from the router and the 5 GHz signal is weak, the 2.4 GHz band with its longer reach is the better pick, and no setting fixes a signal that barely arrives.",
+    "type": "p"
+   },
+   {
+    "text": "The second setting is the software itself. Go to Settings, then System, then Software update, and check for an update. Roku pushes updates in waves, so a model can sit weeks behind the newest version, and the AirPlay fixes in recent updates are worth having. The third is Bandwidth Saver, under Settings, then Network, then Bandwidth saver. It drops the stream after four hours with no remote press, which saves data while cutting a long match short. Turn it off if the TV runs for hours at a time.",
+    "type": "p"
+   },
+   {
+    "text": "Display settings matter less than people expect, but one is worth checking: Settings, then Display type, where the Roku should be set to Automatic so it picks the best resolution the TV supports. Forcing 4K on a TV that handles it poorly looks worse than letting the Roku choose. Audio sits in the same boat. If the sound is out of sync while mirroring, the fix is usually on the phone, not the Roku: close other apps, restart the player, and mirror again.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Join the 5 GHz Wi-Fi network on both the Roku and the phone when the router is close enough for a strong signal",
+     "Check for a software update under Settings, then System, then Software update before a big match",
+     "Turn Bandwidth Saver off if the TV stays on for long stretches without a remote press",
+     "Set Display type to Automatic so the Roku picks the resolution the TV handles best",
+     "Restart the Roku from Settings, then System, then Power, then System restart when the picture starts misbehaving",
+     "Keep the phone charged while mirroring, because an hour of mirrored video drains the battery fast"
+    ],
+    "type": "list"
+   },
+   {
+    "level": 2,
+    "text": "buffering on roku: the usual suspects",
+    "type": "h"
+   },
+   {
+    "text": "Buffering on a Roku almost always comes back to the network, and mirroring adds a second hop that doubles the chances of trouble. The stream travels from the internet to the phone, then from the phone to the Roku, and a weak link anywhere in that chain shows up as a spinning circle. The first test is simple: play the same channel on the phone alone, without mirroring. If it plays cleanly, the phone's internet link is fine and the weak spot is the hop from the phone to the Roku. If it stutters on the phone too, the problem is upstream, and no Roku setting will fix it.",
+    "type": "p"
+   },
+   {
+    "text": "Distance is the usual culprit for the phone-to-Roku hop. A phone in a pocket on the far side of the sofa is further from the Roku than a phone resting on the table next to the TV, and the 5 GHz band that carries the mirrored picture loses strength fast through bodies and furniture. Put the phone down near the TV while it mirrors, or at least out of a pocket. The second culprit is a crowded 2.4 GHz band in a block of flats, where a dozen neighbouring routers fight over the same air. Moving both devices to 5 GHz usually clears that up in one step.",
+    "type": "p"
+   },
+   {
+    "text": "When the picture breaks up on a stick instead of mirroring, the checks change. Restart the stick, restart the router, and try a channel you know well to see if the fault follows one channel or every channel. A fault on every channel points at the network or the stick. A fault on one channel points at that channel's feed, and waiting a few minutes or picking another channel is the honest fix. Keep the routine short and in order: restart the Roku or stick, restart the router, test on a second device, and only then look at the login details.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "which route should you pick",
+    "type": "h"
+   },
+   {
+    "text": "The pick comes down to how much you watch. If IPTV Trends is an occasional thing, a film night or a weekend match, mirroring from the phone you already own costs nothing and takes a minute to start. AirPlay from an iPhone is the tidiest version of that, Android mirroring is a close second, and both are fine when the TV is on for an hour or two. If the TV is the household's main screen and IPTV Trends is on it every evening, the stick wins without a contest. A Firestick or Android TV stick in the HDMI port gives you the full player, the guide, the search, and a remote that controls the whole thing, and the phone stays free in your pocket.",
+    "type": "p"
+   },
+   {
+    "text": "The M3U route through Roku Media Player sits at the bottom of the list for almost everyone. It works, in the strict sense that channels appear on the screen, but it gives up the guide, the groups, and the search that make a service usable day to day, and it asks a computer to stay on as a server. Try it only if you already run a home server and you like the experiment. For everyone else, the choice is really between mirroring and a stick, and the stick is the answer for daily viewing.",
+    "type": "p"
+   },
+   {
+    "text": "Plans work the same way on every route, because the login is the same three fields no matter which device plays them. Premium runs $19.99 for one month, $49.99 for three months, $79.99 for six months, and $99.99 for twelve months, with multi-device plans at $159.99 for two devices, $224.99 for three, and $269.99 for four, all for twelve months. Basic runs $14.99, $24.99, $39.99, and $59.99 for the same lengths, with multi-device plans at $109.99, $159.99, and $199.99. A second screen on the Roku and the phone at the same time needs a multi-device plan, and the [IPTV Trends multi-device plans](/blog/iptv-trends-multi-device) page explains how the extra screens work.",
+    "type": "p"
+   },
+   {
+    "text": "Still deciding which route fits your living room? Try IPTV Trends free for 24 hours before you pay anything. Send 'hello iptv-trends-tv.com, I want to start my 24-hour free trial.' on WhatsApp to +212 604 034 330 and your login details arrive in the same chat - then mirror from your phone or plug in a stick and see the full channel list on your Roku TV for yourself.",
+    "type": "trial"
+   }
+  ],
+  "date": "2026-12-03",
+  "faq": [
+   {
+    "a": "No. There is no IPTV Trends app in the Roku Channel Store, and Roku has no way to install apps from outside the store. IPTV Trends runs through Xtream Codes or an M3U playlist in a player app, and none of the IPTV players are available on Roku OS. The working routes are screen mirroring or AirPlay from a phone, the Roku Media Player with an M3U playlist, or a Firestick or Android TV stick plugged into the TV's HDMI port.",
+    "q": "Is there an IPTV Trends app for Roku?"
+   },
+   {
+    "a": "No. TiviMate is not in the Roku Channel Store, Roku cannot run Android APK files, and there is no Downloader app or sideloading path on Roku OS. TiviMate runs on Firestick, Android TV, and Android phones and tablets. If you want TiviMate on a Roku TV, plug a Firestick into one of the TV's HDMI ports and install TiviMate on the stick, then log in with the same Xtream Codes details.",
+    "q": "Can I install TiviMate on Roku?"
+   },
+   {
+    "a": "It works well for short sessions and less well for all-day viewing. The phone runs the player and sends its screen to the Roku, so the picture depends on your Wi-Fi twice over, the phone screen has to stay on, notifications show up on the TV, and the battery drains fast. On a strong 5 GHz connection an evening of viewing is usually steady. For daily use, a Firestick in the HDMI port gives a steadier picture and frees the phone.",
+    "q": "Does screen mirroring work well for IPTV Trends on Roku?"
+   },
+   {
+    "a": "Most Roku models work through mirroring or AirPlay. AirPlay needs Roku OS 9.4 or later, so very old models may not show the AirPlay menu, while screen mirroring works on a wider range of models. The Roku Ultra has the extra advantage of an Ethernet port for a wired connection. Check your own device under Settings, then System, then About to see the model number and the software version. Roku TVs from TCL, Hisense, and similar brands support the same routes, and they also have the HDMI ports a stick needs.",
+    "q": "Which Roku models work with IPTV Trends?"
+   },
+   {
+    "a": "For daily viewing, yes. A Firestick plugged into the TV's HDMI port runs a real player app with a channel guide, search, and a remote that controls it all, and the phone stays free. Mirroring is free and takes a minute to start, so it suits the odd film night or match, but it ties up the phone, shows notifications on the TV, and depends on the Wi-Fi link between the phone and the Roku. If the Roku TV is the main screen in the house, the stick is the route most people settle on.",
+    "q": "Is a Firestick better than mirroring on a Roku TV?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-trends-tv-26.jpg",
+  "intent": "informational",
+  "keyword": "iptv trends on roku",
+  "metaDescription": "No IPTV Trends app exists for Roku. This guide covers what does work: AirPlay and screen mirroring, the Roku Media Player M3U route, and the Firestick fallback.",
+  "metaTitle": "IPTV Trends on Roku: Setup Guide 2026",
+  "quick": "IPTV Trends on Roku is possible, but not the way most people expect. There is no IPTV Trends app for Roku, and the Roku Channel Store has no TiviMate, no IPTV Smarters, and no way to install one. That fact shapes everything that follows. IPTV Trends on Roku still works, but it works through the routes Roku does allow: screen mirroring or AirPlay from a phone that runs a player app, the Roku Media Player with an M3U playlist, or a Firestick or Android TV stick plugged into the TV's HDMI port. Of those three, the stick is the one that feels most like a normal TV service. This article walks through each route, the settings that matter, and the dead ends to skip.",
+  "slug": "iptv-trends-roku-setup",
+  "source": "iptv-trends-tv.com",
+  "title": "IPTV Trends on Roku: What Works and How to Set It Up"
  }
 ]
