@@ -9381,5 +9381,434 @@
     "intent": "informational",
     "source": "iptv-trends-tv.com",
     "full": true
+  },
+  {
+    "slug": "iptv-trends-audio-out-of-sync",
+    "title": "IPTV Trends Audio Out of Sync: Fix Lip-Sync on Any Player",
+    "metaTitle": "IPTV Trends Audio Out of Sync Fix",
+    "metaDescription": "Fix iptv trends audio out of sync: test three channels, switch the decoder, set audio delay in TiviMate or Smarters, and sort soundbar lag at home today.",
+    "keyword": "iptv trends audio out of sync",
+    "date": "2026-12-12",
+    "image": "/blog-trends-tv-43-iptv-trends-audio-out-of-sync.jpg",
+    "quick": "Most iptv trends audio out of sync cases are fixed in the player, not in the subscription. Restart the stream first, then switch the decoder, then nudge the audio delay in small steps. If every channel is late by the same amount and a soundbar sits in the chain, look at passthrough, Bluetooth and the TV audio delay setting before you blame the feed.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "You notice iptv trends audio out of sync first on a close-up. A presenter on BBC News finishes a sentence, and the last two words arrive after his mouth has already closed. On a football match it is worse: the crowd roars, then the ball hits the net. Nothing looks broken. The picture is sharp, the channel list loads, the guide is right. Sound and picture have simply stopped agreeing with each other, and once you have seen it you cannot unsee it for the rest of the evening."
+      },
+      {
+        "type": "p",
+        "text": "The good news is that lip-sync is one of the more honest faults in IPTV. It leaves clues. A fixed delay on every channel points one way. Drift that grows worse over an hour points another. One bad channel among fifty good ones points somewhere else entirely. Work through those clues in order and you usually fix it with settings you already have, on the stick or box already plugged into your TV."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "What iptv trends audio out of sync is really telling you"
+      },
+      {
+        "type": "p",
+        "text": "A live stream carries picture and sound as separate tracks with timestamps. Your player reads those timestamps and tries to play both tracks together. Anything that slows one track down, or speeds the other up, pulls them apart. A hardware decoder struggling with a 4K HEVC feed can hold the picture back while the audio runs on. A soundbar decoding Dolby Digital can hold the audio back while the picture runs on. Bluetooth headphones add their own delay on top of everything. Same symptom, three different addresses."
+      },
+      {
+        "type": "p",
+        "text": "Start with a three-channel test, the same habit that saves time in our [IPTV Trends black screen](/blog/iptv-trends-black-screen/) guide. Pick a news channel with a talking head, a sports channel and a film channel. Watch each for a minute. If all three are out by roughly the same amount, the fault sits in your player, your TV or your audio chain. If only one is out, that feed is the problem and no setting at home will repair it. Try the HD or backup copy of that channel instead and move on with your evening."
+      },
+      {
+        "type": "p",
+        "text": "Note the direction, too. Voices arriving before lips move means the audio is early and needs delaying. Lips moving before voices arrive means the audio is late and needs advancing, or something downstream needs to stop holding it back. People mix these up constantly and then turn the one correct setting the wrong way, doubling the error. Write it down in plain words: sound early, or sound late. Every later step hangs on that one observation."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "The thirty-second resets worth trying first"
+      },
+      {
+        "type": "p",
+        "text": "Before you touch a single setting, force the player to rebuild the stream. Switch to another channel, wait a few seconds, and switch back. On a film or series episode, pause for five seconds and resume. Both tricks make the player rejoin from a fresh keyframe, where audio and video timestamps line up again. Minor drift caused by a brief network hiccup often vanishes right there, and you have spent nothing but half a minute."
+      },
+      {
+        "type": "p",
+        "text": "If the drift returns quickly, restart the player properly. On a Firestick or Android TV box, go to Settings, then Applications, find your player, and choose Force Stop before reopening it. Simply pressing Home and coming back leaves the old process alive with its old buffers. While you are there, clear the cache, not the data. Cache clearing keeps your login and favourites. Clearing data wipes them, and retyping a long password with a TV remote is nobody's idea of a good Saturday."
+      },
+      {
+        "type": "p",
+        "text": "Also check whether the problem follows a pattern in time. Sync that starts perfect and slides over forty minutes usually means the decoder is slowly losing the race. Sync that is wrong from the first second, by the same amount, every time, usually means a fixed delay in the chain: a soundbar, a receiver, Bluetooth, or a TV audio setting somebody changed months ago and forgot. Those two patterns need different fixes, which is why the observation matters more than any single toggle."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Switch the decoder before you chase milliseconds"
+      },
+      {
+        "type": "p",
+        "text": "The decoder setting is the fix most people skip, and it clears a large share of stubborn cases. TiviMate, IPTV Smarters Pro and XCIPTV all let you choose between hardware and software decoding, sometimes per playlist, sometimes during playback. Hardware decoding uses the chip in your stick or box. Software decoding uses the main processor. If the hardware path is stumbling over a particular codec, the picture judders or lags while audio carries on. If the processor is weak, software decoding falls behind instead."
+      },
+      {
+        "type": "p",
+        "text": "So try the opposite of whatever you have now. In TiviMate, open Settings, then Playback, and change the decoder option, then replay the same channel. In Smarters, the choice sits in the player settings during playback, and switching the external player to VLC is another way to test the same theory. Test on the channel that showed the fault, not on a random one. A news close-up or a drummer in a music video tells you the truth faster than a wide shot of a football pitch."
+      },
+      {
+        "type": "p",
+        "text": "Pay attention to 4K channels here. A stick that handles HD all day can still struggle with a 4K HEVC sports feed, and lip-sync is often the first visible symptom, before buffering starts. If HD copies stay in sync and 4K copies drift, believe that result. Our [IPTV Trends buffering fix](/blog/iptv-trends-buffering-fix/) guide covers the connection side, but a decoder at its limit is a hardware fact, not a network one. Watching the HD copy is a perfectly respectable answer until the stick gets replaced."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Set the audio delay in small, honest steps"
+      },
+      {
+        "type": "p",
+        "text": "When the offset is small and steady, the audio delay control is the right tool. TiviMate exposes audio sync during playback through the audio track menu. Smarters hides an audio delay option in its player controls. VLC on a computer uses the J and K keys to shift audio in small steps, which makes it a handy test bench. The unit is milliseconds, and human ears start noticing lip-sync errors at roughly a tenth of a second, so small numbers matter more than people expect."
+      },
+      {
+        "type": "p",
+        "text": "Work in steps of about 100 milliseconds. Sound early means you add positive delay, holding the audio back. Sound late means you reduce delay or go negative, pulling the audio forward. Change, watch a talking head for thirty seconds, change again. Resist the urge to jump straight to 500 milliseconds because a forum post said so. Their soundbar, their TV and their stick are not yours, and an overshoot in the opposite direction feels just as wrong as the original fault."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Sound arrives before lips move: add positive audio delay, around +100 to +300 ms to start.",
+          "Lips move before sound arrives: use a negative offset, or remove delay downstream first.",
+          "Drift grows over time: decoder problem, not a fixed offset. Change the decoder.",
+          "Only one channel is out: that feed is faulty. Use its HD or backup copy.",
+          "Every channel out by the same amount: soundbar, receiver, Bluetooth or TV setting.",
+          "Sync breaks after pausing: resume, or switch channel away and back to resync."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "One warning about per-channel offsets. Some players remember the delay you set for a channel or a playlist. That is helpful when one broadcaster is consistently late, and a trap when you set a big offset during a temporary fault and then forget it exists. If a channel suddenly sounds wrong weeks later while its neighbours are fine, check whether an old offset is still saved against it before you start the whole diagnosis again."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Soundbars, receivers and the passthrough trap"
+      },
+      {
+        "type": "p",
+        "text": "A soundbar is the single most common cause of fixed audio delay in a living room. When your player passes Dolby Digital or DTS straight through to the bar, the bar has to decode it before it can play it, and decoding takes time. The TV, meanwhile, shows the picture with almost no delay. The result is sound trailing behind lips by a steady amount on every channel, exactly the pattern from the three-channel test. Surround sound feels like the premium choice, right up until the dialogue lands late."
+      },
+      {
+        "type": "p",
+        "text": "The quick test is to switch the player audio output from passthrough to PCM or stereo, so the stick or box decodes the audio itself and sends plain stereo onward. In TiviMate this lives in the playback audio settings. If sync snaps back, you have found your culprit and you get to choose: keep PCM and perfect sync, or keep passthrough and correct the delay in the TV or soundbar settings. Many Samsung, LG and Sony sets have an audio delay or lip-sync slider in the sound menu, and many soundbars have one in their app. Use one slider, not three."
+      },
+      {
+        "type": "p",
+        "text": "HDMI ARC and eARC add their own wrinkles. A bar connected by optical cable behaves differently from one on the ARC port, and an older TV can add delay on ARC that it never adds on its own speakers. Test with the TV speakers for two minutes, even if the sound is thin. If sync is perfect on TV speakers and late on the bar, the subscription and the player are innocent. The chain after the TV is where your evening went."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Bluetooth, game mode and TV picture processing"
+      },
+      {
+        "type": "p",
+        "text": "Bluetooth headphones and wireless speakers delay audio by design. The signal gets encoded, sent, decoded and buffered, and that journey can add well over a tenth of a second. No player offset fully hides it on live sport, because you would need to delay the picture instead. If sync is fine on speakers and late on headphones, that is the technology talking, not a fault. Wired headphones, or a low-latency codec where both ends support it, are the honest fixes."
+      },
+      {
+        "type": "p",
+        "text": "Television picture processing pulls the other way. Motion smoothing, noise reduction and other enhancement layers take time to compute, so the picture arrives late while audio from a soundbar arrives on time. That gives you sound early, the mirror image of the soundbar problem. Game mode switches most of that processing off, which is why sync often improves the moment you enable it. You may prefer the smoother picture for films. Fine. Just know the trade you are making, and use the audio delay slider to compensate if you keep the processing on."
+      },
+      {
+        "type": "p",
+        "text": "Frame-rate matching deserves a mention too. Players that switch the TV refresh rate to match the stream can introduce a brief black screen and, on some sets, a small sync shift after the switch. If sync is only wrong on 50 Hz European channels or only on 24p films, test with frame-rate matching off for an evening. A slightly less perfect motion cadence beats dialogue that lands in the wrong mouth."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Pattern you see",
+            "Likely cause",
+            "First move"
+          ],
+          [
+            "All channels, sound late by same amount",
+            "Soundbar or receiver decoding",
+            "Switch player output to PCM or stereo"
+          ],
+          [
+            "All channels, sound early",
+            "TV picture processing delay",
+            "Try game mode or add audio delay"
+          ],
+          [
+            "Drift grows over 30 to 60 minutes",
+            "Decoder losing the race",
+            "Switch hardware and software decoding"
+          ],
+          [
+            "One channel only",
+            "Faulty feed",
+            "Play the HD or backup copy"
+          ],
+          [
+            "Late only on headphones",
+            "Bluetooth delay",
+            "Wired headphones or speakers test"
+          ],
+          [
+            "Wrong after pausing a film",
+            "Buffer timestamps",
+            "Pause again, or restart the episode"
+          ]
+        ]
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "When the stream itself is out of sync"
+      },
+      {
+        "type": "p",
+        "text": "Sometimes nobody at home is at fault. A broadcaster feed can arrive with its audio already offset, and every viewer of that copy sees the same error. The tell is consistency across devices: the same channel is out by the same amount on the TV, the tablet and the phone, while neighbouring channels are fine. At that point, use another copy of the channel, report the channel name and the time you saw it, and stop rearranging your living room. A screenshot of the channel name helps support more than a long description of the symptom."
+      },
+      {
+        "type": "p",
+        "text": "Live sport adds one more twist. Different copies of the same match can run at different delays behind real time, and a copy that buffers and rejoins can land a few seconds behind a neighbour's screen. That is broadcast delay, not lip-sync, and the commentary will still match the pictures on your own screen. Judge sync only against what your screen shows: mouths, whistles, a bat hitting a ball. The group chat celebrating early is a separate heartbreak."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "A sensible order to work in, start to finish"
+      },
+      {
+        "type": "p",
+        "text": "Put together, the order that wastes the least time looks like this. Run the three-channel test and note sound early or sound late. Try the channel-switch and pause resets. Switch the decoder and retest the same channel. Only then reach for the audio delay slider, in 100 millisecond steps. If a soundbar or receiver is involved, test TV speakers and PCM output before you settle on a permanent offset. Check Bluetooth and game mode last, because they explain the cases the earlier steps cannot."
+      },
+      {
+        "type": "p",
+        "text": "Keep notes as you go, even rough ones on your phone. Decoder set to software, delay plus 200, PCM on. Three lines. The next time something shifts, after an app update or a new stick, those notes turn a frustrating evening into a five-minute job. Our [IPTV Trends TiviMate setup](/blog/iptv-trends-tivimate-setup/) guide is a good place to confirm where each of these settings lives before you start tapping through menus at midnight."
+      },
+      {
+        "type": "p",
+        "text": "And if you are still deciding whether the service suits your setup at all, test sync during the free trial on your own TV, your own soundbar and your own stick. That is the only chain that matters. A channel that stays in sync through a full match and a film, on the hardware you actually own, tells you more than any review page, this one included."
+      },
+      {
+        "type": "trial",
+        "text": "Test lip-sync on your own TV before you pay anything. Message us on WhatsApp +212 604 034 330 with: hello iptv-trends-tv.com, I want to start my 24-hour free trial. Run a news channel, a match and a film on the trial login, with your soundbar connected the way you normally watch. Premium is $19.99 for a month and Basic is $14.99 if you decide to stay, but the trial comes first and needs no card."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why is my IPTV audio out of sync with the picture?",
+        "a": "Usually because one part of the chain delays sound or picture more than the other. A struggling decoder holds the picture back, a soundbar decoding surround sound holds the audio back, Bluetooth adds its own delay, and TV picture processing can make the image late. Test three channels first: the same delay everywhere points at your player, TV or audio chain, while one bad channel points at that feed."
+      },
+      {
+        "q": "How do I fix audio delay in TiviMate?",
+        "a": "Start the channel, open the playback menu, and look for the audio track or audio sync option. Adjust in steps of about 100 milliseconds, watching a talking head after each change. Add positive delay if sound arrives before lips move. Use a negative offset if lips move first. If the drift keeps growing over time, change the decoder in Settings, then Playback, instead of chasing the offset."
+      },
+      {
+        "q": "Does a soundbar cause lip-sync problems with IPTV?",
+        "a": "It can. When the player passes Dolby Digital through, the soundbar must decode it before playing, and that takes time while the TV shows the picture straight away. Test by switching the player audio output to PCM or stereo, or by using the TV speakers for two minutes. If sync returns, use the audio delay slider in the TV or soundbar settings, and adjust only one of them."
+      },
+      {
+        "q": "Why does audio drift further out of sync the longer I watch?",
+        "a": "Growing drift usually means the decoder is slowly losing the race, often on demanding 4K HEVC streams or on an older stick. Switch between hardware and software decoding and retest the same channel. If HD copies stay in sync while 4K copies drift, the device is at its limit. A fixed offset will not cure drift that keeps increasing."
+      },
+      {
+        "q": "Can a VPN or slow internet cause audio sync issues?",
+        "a": "A poor connection causes buffering and stutter first, and repeated rebuffering can knock audio and video timestamps apart. If sync breaks exactly when the picture freezes or drops quality, treat it as a connection problem: test wired ethernet, move closer to the router, or compare with the VPN off. Steady delay with a perfect picture is almost never the internet connection."
+      }
+    ],
+    "intent": "informational",
+    "source": "iptv-trends-tv.com",
+    "full": true
+  },
+  {
+    "slug": "iptv-trends-subtitles",
+    "title": "IPTV Trends Subtitles: Turn Them On, Pick a Language, Fix Timing",
+    "metaTitle": "IPTV Trends Subtitles Guide",
+    "metaDescription": "Turn on iptv trends subtitles in TiviMate, IPTV Smarters Pro and VLC, choose a language, and fix missing or badly timed captions on live TV and films.",
+    "keyword": "iptv trends subtitles",
+    "date": "2026-12-12",
+    "image": "/blog-trends-tv-44-iptv-trends-subtitles.jpg",
+    "quick": "iptv trends subtitles live in the player, not in the subscription. Start the channel or film, open the playback menu, and pick a subtitle or closed caption track. Live channels only show captions when the broadcaster sends them, while films and series carry subtitle tracks far more often. An empty track list means the stream has nothing to show.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Most people go looking for iptv trends subtitles at about eleven at night. The baby is asleep, the volume is down to a whisper, and a film everyone wanted to watch has dialogue mixed so quietly that half the plot is guesswork. Or a parent wants captions on the news. Or the football is on in a noisy room and the commentary might as well be mime. The setting exists, but it hides in the one place nobody checks first: inside the player, during playback, behind a small speech-bubble or CC icon."
+      },
+      {
+        "type": "p",
+        "text": "That hiding place explains most of the confusion. The subscription delivers channels and a film library. The player app decides whether captions appear, which language you get, and how big the text is. Change the app and the menus move. Change the device and the defaults reset. Once you know which layer owns what, subtitles stop feeling like luck and start behaving like a setting you control."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "How iptv trends subtitles actually work"
+      },
+      {
+        "type": "p",
+        "text": "A subtitle track is a separate stream of timed text travelling alongside the picture and sound. On live television it usually arrives as broadcast closed captions, the same captions a terrestrial or cable box would show. On films and series it is more often a subtitle file embedded in the video, sometimes in several languages, sometimes in one, sometimes in none. Your player can only display a track that exists. No menu, however deep, creates captions for a channel that never sent them."
+      },
+      {
+        "type": "p",
+        "text": "That single fact sorts most complaints. Films and series in a large library carry subtitle tracks often, because the files come with them. Live channels are patchier. Major news and entertainment channels in their home market frequently carry captions. Sports channels, smaller regional channels and many international feeds often do not, or carry them in the local language only. Expecting English captions on every live channel from every country is expecting something the broadcasters themselves never produced."
+      },
+      {
+        "type": "p",
+        "text": "There is also a difference between subtitles and closed captions, even though players blur the labels. Subtitles translate dialogue. Closed captions transcribe dialogue and describe sounds, which is why you see notes like door slams or crowd cheers in brackets. For most viewers the practical difference is small, but it explains why captions on a live match sometimes describe the stadium noise while film subtitles stick to speech."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Turn subtitles on in TiviMate"
+      },
+      {
+        "type": "p",
+        "text": "In TiviMate, start the channel or film, then press OK or the menu button to bring up the playback controls. Look for the closed captions or subtitle option in the control row and select it. You will see the tracks the stream offers, listed by language, plus an off option. Pick your language and the text appears within a second or two. If the list is empty on a live channel, try a film before concluding anything is broken. The channel may simply carry no captions."
+      },
+      {
+        "type": "p",
+        "text": "TiviMate also lets you stop doing this channel by channel. In Settings, then Playback, there is an option to show closed captions for all channels, along with preferred language choices in recent versions. Turn that on and captions appear automatically wherever a track exists. Text size and style follow the caption settings of the device itself, so on a Firestick you adjust them under Accessibility, then Closed Caption, in the Fire TV settings. Bigger text with a dark background box is far easier to read over bright sport than the default thin white letters."
+      },
+      {
+        "type": "p",
+        "text": "One TiviMate quirk is worth knowing. Some streams hide their caption track from the hardware decoder but reveal it under software decoding. If a film shows no tracks in TiviMate yet the same title has subtitles in another player, switch the decoder for that playlist and check again. Our [IPTV Trends TiviMate setup](/blog/iptv-trends-tivimate-setup/) guide shows where the playback settings sit if the menus are new to you."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Subtitles in IPTV Smarters Pro and other players"
+      },
+      {
+        "type": "p",
+        "text": "IPTV Smarters Pro puts the control in the playback overlay. Start playback, press OK or tap the screen, and look for the speech-bubble or CC icon. On films and series, the subtitle and audio track selector appears there, and you pick a language from the list. Smarters can also fetch subtitles online for some on-demand titles when no embedded track exists, though results vary by title and language, and a downloaded track for the wrong cut of a film drifts out of step before long."
+      },
+      {
+        "type": "p",
+        "text": "XCIPTV keeps subtitle choices under the settings gear during playback, alongside audio tracks and stream quality. VLC, on a computer or phone, uses the Subtitle menu, and lets you drag an SRT file onto the window to load it. Kodi has the strongest subtitle tools of the common players, with preferred language settings and download services, at the cost of a steeper learning curve. The pattern is the same everywhere: playback menu first, track list second, language third."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Live channel, empty track list: the broadcaster sends no captions on that feed.",
+          "Film with several languages listed: pick one, and the player remembers it for the session.",
+          "Captions on every channel wanted: use the player setting to show captions for all channels.",
+          "Text too small or washed out: change size and background in device accessibility settings.",
+          "Subtitles early or late: look for a subtitle delay or offset control in the player.",
+          "Wrong language keeps appearing: set a preferred subtitle language in playback settings."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Smart TV apps deserve a separate note. Players built for Samsung Tizen and LG webOS often leave captions to the television itself. On LG sets the switch sits under Settings, General, Accessibility, Closed Caption. Samsung puts it under Settings, General, Accessibility, Caption. The CC or subtitle button on the remote may work during playback too. If neither does anything, that app on that platform cannot show the track, and the practical answer is a Firestick or Android box running TiviMate or Smarters instead."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Choosing a language and making it stick"
+      },
+      {
+        "type": "p",
+        "text": "Language choice is where households quietly fall out with their setup. A film opens with Spanish subtitles because that track was listed first. The news shows captions in a language nobody reads. The fix is the preferred language setting in the player, where it exists, plus a moment of patience the first time each app is used. Set the preference once, then test on two or three titles, because a single film with only one track proves nothing about your settings."
+      },
+      {
+        "type": "p",
+        "text": "Audio tracks and subtitle tracks travel together in most menus, which causes its own mix-ups. Picking a different audio language changes what you hear. Picking a subtitle language changes what you read. For a foreign series, the combination most people want is original audio with subtitles in their own language, and both choices sit in the same playback panel. For a dubbed film with captions for the hard of hearing, you want the dubbed audio and captions in the same language as the dub, or the text and speech will disagree in ways that feel like errors."
+      },
+      {
+        "type": "p",
+        "text": "Families get extra value here. Captions help children who are learning to read, grandparents who hear dialogue less clearly than they admit, and anyone watching in a second language. Our [IPTV Trends for families](/blog/iptv-trends-for-families/) article covers the wider setup, but the short version is simple: turn captions on by default, make the text large enough to read from the sofa, and let anyone who hates them switch them off per channel. Default-on is the setting that survives real life."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Player",
+            "Where the subtitle control lives",
+            "Good to know"
+          ],
+          [
+            "TiviMate",
+            "Playback controls, CC option",
+            "Show captions for all channels in Settings, Playback"
+          ],
+          [
+            "IPTV Smarters Pro",
+            "Playback overlay, speech-bubble icon",
+            "Can fetch online subtitles for some films"
+          ],
+          [
+            "XCIPTV",
+            "Settings gear during playback",
+            "Audio and subtitle tracks share the menu"
+          ],
+          [
+            "VLC",
+            "Subtitle menu",
+            "Drag an SRT file onto the window to load it"
+          ],
+          [
+            "Samsung and LG TV apps",
+            "TV accessibility caption settings",
+            "Remote CC button may work during playback"
+          ]
+        ]
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "When subtitles are missing, wrong or badly timed"
+      },
+      {
+        "type": "p",
+        "text": "Work the problem in order. First, test a film rather than a live channel, because films carry tracks far more reliably. Second, try another copy or quality of the same title, since library entries come from different sources and one version may carry subtitles the other lacks. Third, try a second player. If VLC shows tracks that your main app hides, the stream is fine and the app or its decoder is the limit. That three-step test takes five minutes and replaces an evening of guessing."
+      },
+      {
+        "type": "p",
+        "text": "Timing problems split into two kinds. Subtitles that run consistently a second early or late can be nudged with a subtitle delay or offset control, where the player offers one, measured in milliseconds or seconds. VLC and Kodi both do this well. Subtitles that start in step and drift further away belong to a mismatched track, often a downloaded file made for a different cut of the film. No offset fixes drift. Find another track or another copy of the title."
+      },
+      {
+        "type": "p",
+        "text": "Burned-in subtitles are the third case, and they confuse people because there is nothing to switch. The text is part of the picture itself, baked into the video. You cannot turn it off, change its language or make it bigger. Some international film copies arrive this way. If burned-in text in the wrong language ruins a title for you, look for a different version of the same film in the library. Our [IPTV Trends movies and series](/blog/iptv-trends-movies-and-series/) guide explains how duplicate versions are usually labelled."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Subtitles, plans and what to check before you pay"
+      },
+      {
+        "type": "p",
+        "text": "Subtitle availability does not change with your plan tier. Basic at $14.99 a month and Premium at $19.99 a month draw on the same library and the same live feeds, so captions depend on the channel, the title and your player, not on what you paid. Anyone promising guaranteed subtitles in your language on every channel is promising something no provider controls, because the broadcasters decide what their feeds carry."
+      },
+      {
+        "type": "p",
+        "text": "So check the things that matter to you during the free trial, on your own device. Put captions on the news channel you watch every morning. Open a film your household actually wants to see and look at the track list. Try a series episode in a second language if that is your habit. Ten minutes of that tells you whether the library and your player suit your home, which is worth more than any feature list, including the one on this page."
+      },
+      {
+        "type": "p",
+        "text": "If captions matter because someone in the house relies on them, say so when you message for the trial. Naming the channels and languages you need lets support point you at the copies most likely to carry tracks, and saves you testing the whole library yourself. Straight questions get straight answers, and subtitles are exactly the kind of detail worth settling before money changes hands."
+      },
+      {
+        "type": "trial",
+        "text": "Check subtitles on your own TV before you pay anything. Message us on WhatsApp +212 604 034 330 with: hello iptv-trends-tv.com, I want to start my 24-hour free trial. Test your news channel, a film and a series episode on the trial login, in the player you plan to keep. Premium is $19.99 for a month and Basic is $14.99 if you decide to stay, but the trial comes first and needs no card."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why are there no subtitles on my IPTV channel?",
+        "a": "Most likely the broadcaster does not send captions on that feed. Live channels carry captions far less reliably than films and series, and sports or international channels often have none, or only in the local language. Test a film first: if the film shows subtitle tracks and the channel does not, your player is working and the channel simply has nothing to show."
+      },
+      {
+        "q": "How do I turn on subtitles in TiviMate for every channel?",
+        "a": "During playback, open the controls and choose the closed captions option to pick a track for the current channel. To make captions automatic, go to Settings, then Playback, and enable the option to show closed captions for all channels. Text size and background come from the device caption settings, under Accessibility on a Firestick or Android TV box."
+      },
+      {
+        "q": "Can I get subtitles in my language on foreign channels?",
+        "a": "Only if the feed or title carries a track in that language. Players display tracks that exist; they do not translate live television. Films and series often carry several subtitle languages, while live channels usually carry captions only in the broadcaster's home language, if at all. Check the track list during playback to see what a given title offers."
+      },
+      {
+        "q": "Why are my subtitles out of sync with the dialogue?",
+        "a": "A constant offset, always a second early or late, can be corrected with a subtitle delay setting in players such as VLC or Kodi. Subtitles that drift further out over time usually belong to a different cut of the film, common with downloaded subtitle files. That cannot be fixed with an offset. Choose another track or another copy of the title."
+      },
+      {
+        "q": "Do subtitles work on Samsung and LG smart TV apps?",
+        "a": "Sometimes, and it depends on the app. Many Tizen and webOS players leave captions to the TV, so check Settings, General, Accessibility for the caption switch, and try the CC button on the remote during playback. If nothing appears, that app cannot show the track. A Firestick or Android box running TiviMate or IPTV Smarters Pro handles subtitles more reliably."
+      }
+    ],
+    "intent": "informational",
+    "source": "iptv-trends-tv.com",
+    "full": true
   }
 ]
